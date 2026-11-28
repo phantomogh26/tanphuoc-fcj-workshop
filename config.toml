@@ -1,4 +1,4 @@
-baseURL = "https://workshop-sample.awsfcaj.com/"
+baseURL = "https://tanphuoc-aws.workshop.id.vn/"
 relativeURLs = false
 canonifyURLs = false
 defaultContentLanguage = "en"
