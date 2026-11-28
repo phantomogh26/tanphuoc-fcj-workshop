@@ -1,126 +1,121 @@
 ---
-title: "Event 2"
-date: 2024-01-01
-weight: 1
+title: "Fireside Chat with Dr. Werner"
+date: 2026-10-02
+weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
-
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+# Summary Report: “Fireside Chat with Dr. Werner”
 
 ### Event Objectives
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
-
-### Speakers
-
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+- Gain insights into the evolution of **Cloud Computing** and the future of AI
+- Understand the challenges of building and operating systems at global scale
+- Explore the engineering principles behind Amazon's distributed infrastructure
+- Learn how AI is transforming software engineering and the role of developers
+- Understand the importance of systems thinking, ownership, communication, and continuous learning
+- Exchange perspectives with technology professionals and the developer community
 
 ### Key Highlights
 
-#### Identifying the drawbacks of legacy application architecture
+#### The Evolution of Cloud Computing: Lessons from Amazon's Journey
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+- Explore the early infrastructure challenges Amazon faced while operating at an increasingly large scale
+- Understand how traditional relational database systems struggled to handle Amazon's growing traffic and workload requirements
+- Learn about a critical database failure during the holiday shopping season that resulted in significant business losses
+- Understand how Amazon analyzed its database workload patterns:
+  - **70%:** Simple Key-Value queries
+  - **20%:** Queries involving individual, unrelated tables
+  - **10%:** Operations that genuinely required relational database capabilities
+- Explore how these findings influenced Amazon's decision to develop its own distributed Key-Value storage technology
+- Understand the origins of **Amazon DynamoDB** and the importance of designing infrastructure around actual workload requirements
+- Recognize why large-scale systems sometimes require purpose-built solutions rather than relying exclusively on traditional enterprise software
 
-#### Transitioning to modern application architecture – Microservices
+#### Building Reliable Systems at Global Scale: Operational Excellence
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
+- Understand the engineering principles that support highly available and resilient distributed systems
+- Explore four important practices behind Amazon's operational excellence:
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+  - **Measuring at the 99.9th Percentile:** Understand why average latency can hide poor user experiences and why tail latency metrics such as P99.9 are important
+  - **Everything Fails All the Time:** Design systems with the assumption that individual components and infrastructure will eventually fail
+  - **GameDays:** Intentionally simulate failures to evaluate system resilience, automated failover, and recovery capabilities
+  - **Pay-as-You-Go Model:** Understand how cloud computing changes the traditional IT economic model by allowing customers to pay for resources based on actual usage
+- Recognize the importance of automated recovery instead of relying entirely on manual intervention
+- Understand how operational discipline contributes to long-term system reliability
 
-#### Domain-Driven Design (DDD)
+#### The Renaissance Developer: Redefining Software Engineering in the AI Era
 
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
+- Understand why AI does not necessarily make software engineers obsolete but changes the skills required to remain effective
+- Explore the concept of the **Renaissance Developer**, characterized by five essential qualities:
 
-#### Event-Driven Architecture
+  - **Curiosity and Continuous Learning:** Continuously learn new technologies, experiment with unfamiliar tools, and adapt to changing engineering practices
+  - **Systems Thinking:** Understand the overall architecture and how individual components interact within complex systems
+  - **Ownership:** Take responsibility for the software being developed, including its reliability, security, and production behavior
+  - **T-Shaped Expertise (Polymathy):** Develop deep knowledge in one technical area while maintaining broader knowledge across related disciplines
+  - **Communication Skills:** Understand customer requirements, identify actual business problems, and communicate technical decisions effectively
+- Understand the engineering principle: **"If you build it, you own it"**
+- Recognize that AI-generated code does not transfer responsibility away from the developer
+- Understand why engineers need to look beyond individual programming languages and frameworks
+- Learn how combining technical depth with broader knowledge enables better architectural decisions
 
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
+#### Artificial Intelligence: A Catalyst for Engineering Productivity
 
-#### Compute Evolution
-
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
-
-#### Amazon Q Developer
-
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
+- Understand how AI significantly reduces the time required to develop prototypes and experiment with new ideas
+- Explore how development tasks that previously took weeks can now be completed within hours with AI assistance
+- Recognize AI as a powerful productivity tool rather than a replacement for engineering judgment
+- Understand the limitations of AI-generated code, including potential security vulnerabilities, edge cases, and inefficiencies
+- Recognize the importance of reviewing, validating, and testing AI-generated output before production deployment
+- Understand why human capabilities such as judgment, creativity, empathy, and professional responsibility remain essential
+- Learn why developers should embrace new technologies instead of becoming overly attached to existing tools and practices
 
 ### Key Takeaways
 
-#### Design Mindset
+#### Cloud Architecture and Distributed Systems
 
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
+- Understand how real-world infrastructure challenges can drive the development of new technologies such as DynamoDB
+- Recognize the importance of selecting appropriate data storage solutions based on actual workload patterns
+- Understand the principles of high availability, fault tolerance, and automated recovery
+- Learn why tail latency metrics are important when evaluating system performance
+- Recognize the value of failure simulation and continuous operational testing through GameDays
+- Understand how the pay-as-you-go model changes infrastructure planning and cost management
 
-#### Technical Architecture
+#### Software Engineering in the AI Era
 
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
+- Understand that AI changes the development process but does not eliminate the need for strong engineering fundamentals
+- Recognize the importance of systems thinking when designing complex applications
+- Learn the significance of taking full ownership of software quality and production behavior
+- Understand why engineers should develop both specialized technical expertise and broader knowledge across disciplines
+- Recognize communication as an essential engineering skill, particularly when translating business requirements into technical solutions
+- Understand the importance of continuous learning in an industry where technologies and development tools evolve rapidly
 
-#### Modernization Strategy
+#### AI and Developer Productivity
 
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
+- Recognize how AI accelerates prototyping and software development
+- Understand the importance of human validation when using AI-generated code
+- Learn to evaluate AI-generated solutions in terms of correctness, security, performance, and maintainability
+- Understand why AI should be treated as a development tool rather than a substitute for engineering responsibility
 
 ### Applying to Work
 
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
+- Consider workload patterns and application requirements when choosing databases and designing storage architectures
+- Apply fault-tolerance principles when designing AWS architectures, ensuring that individual component failures do not cause complete system outages
+- Monitor tail latency and other performance metrics instead of relying exclusively on average response times
+- Consider failure simulations and automated recovery mechanisms when evaluating system reliability
+- Use AI tools to accelerate prototyping, development, and experimentation while maintaining human oversight
+- Review and test AI-generated code carefully before integrating it into applications
+- Develop a broader understanding of system architecture, databases, networking, security, and application design rather than focusing exclusively on individual technologies
+- Improve communication skills to better understand requirements, identify actual problems, and explain technical trade-offs
+- Take ownership of developed systems throughout their lifecycle, including deployment, monitoring, troubleshooting, and maintenance
 
 ### Event Experience
 
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
+Attending **Fireside Chat with Dr. Werner** provided an opportunity to gain perspectives from one of the leading figures in modern cloud computing. The discussion covered not only the evolution of Amazon's infrastructure but also the engineering principles and decisions behind building systems that operate at global scale.
 
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
+One particularly interesting topic was the origin of DynamoDB. The story demonstrated how real-world infrastructure limitations can lead to significant technological innovations. It also reinforced the importance of understanding workload patterns, selecting appropriate technologies, and designing systems with reliability and scalability in mind.
 
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
+The discussion about the **Renaissance Developer** was another valuable takeaway. As AI continues to transform software development, technical knowledge alone is not sufficient. Engineers must also develop systems thinking, communication skills, curiosity, and a strong sense of ownership. AI can accelerate development, but responsibility for the final product remains with the people building it.
 
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
+> Fireside Chat with Dr. Werner broadened my understanding of distributed systems, operational excellence, and the future of software engineering. It reinforced the importance of continuous learning, systems thinking, and taking ownership of the solutions I build, especially in an era where AI is becoming an increasingly important part of development.
 
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
-
-#### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
-
-#### Some event photos
-*Add your event photos here*  
-
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+![Fireside Chat with Dr. Werner event](/images/4-EventParticipated/4.2-Fireside-Chat/event-image.jpg)

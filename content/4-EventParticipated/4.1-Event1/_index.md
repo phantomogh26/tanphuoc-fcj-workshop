@@ -1,126 +1,121 @@
 ---
-title: "Event 1"
-date: 2024-01-01
+title: "Cloud Mastery"
+date: 2026-11-14
 weight: 1
 chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
-
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+# Summary Report: “Cloud Mastery”
 
 ### Event Objectives
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
-
-### Speakers
-
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+- Understand how to build, deploy, and manage AI agents using **Amazon Bedrock AgentCore**
+- Explore agent observability, memory management, identity, and runtime capabilities
+- Learn how to integrate AI agents with enterprise systems and external tools
+- Understand the challenges of adopting AI in enterprise environments
+- Explore practical approaches to improving AI scalability, security, reliability, and cost efficiency
 
 ### Key Highlights
 
-#### Identifying the drawbacks of legacy application architecture
+#### Agent Performance Meets Service Health: Understanding Agent Observability
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+- Understand why monitoring agent performance requires visibility into the underlying execution process
+- Explore **Amazon Bedrock AgentCore Observability**
+- Track agent execution through traces, spans, and telemetry
+- Monitor performance metrics, token usage, and latency
+- Identify errors and troubleshoot individual agent steps
+- Understand the importance of observability for compliance, traceability, and root-cause analysis
 
-#### Transitioning to modern application architecture – Microservices
+#### AgentCore Memory: Building Context-Aware Agents
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
+- Understand the differences between **Short-Term Memory** and **Long-Term Memory**
+- Explore how agents store and retrieve memories across sessions
+- Learn about semantic and episodic memory
+- Understand memory extraction, consolidation, and retrieval processes
+- Explore namespace-based memory organization and data isolation
+- Learn how AgentCore Memory supports automated memory management and context-aware interactions
+- Identify common memory challenges, including retrieval accuracy, privacy, security, and observability
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+#### Authorization in Bedrock AgentCore Gateway
 
-#### Domain-Driven Design (DDD)
+- Understand how **Amazon Bedrock AgentCore Gateway** connects AI agents with external tools and APIs
+- Explore inbound and outbound authorization workflows
+- Learn how OAuth 2.0 and JWT tokens support secure access
+- Understand workload identity and token exchange
+- Explore how **AgentCore Identity** manages credentials, authorization, and secure access to external resources
 
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
+#### Building and Scaling Agents with AgentCore Runtime and Strands
 
-#### Event-Driven Architecture
+- Understand the architecture of **Amazon Bedrock AgentCore Runtime**
+- Explore how **Strands Agents** can be deployed using AgentCore Runtime
+- Learn about the universal agent architecture and its inbound/outbound components
+- Understand how agents interact with tools and external services
+- Explore workload access tokens and secure agent execution
+- Learn how to scale agent workloads while maintaining consistent execution environments
 
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
+#### AI in Enterprise: From Individual Agents to Enterprise-Scale Solutions
 
-#### Compute Evolution
+- Understand the challenges of scaling AI agents across enterprise environments
+- Explore the Cox Automotive case study on security and scalability
+- Learn how multiple specialized agents can be consolidated into a unified platform
+- Examine the transition from individual support agents to a centralized agent platform
+- Understand how AI automation can improve operational efficiency and reduce manual workloads
+- Explore practical applications of AI in enterprise customer support and business operations
 
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
+#### Building Enterprise AI Solutions with AWS: The Restaurant Case Study
 
-#### Amazon Q Developer
-
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
+- Understand the gap between academic AI projects and real-world enterprise requirements
+- Explore the four pillars of enterprise AI:
+  - **The Cloud:** Infrastructure and operational foundation
+  - **The Four Pillars:** Reliability, security, scalability, and cost efficiency
+  - **The AI Workflow:** Integrating data, AI models, features, and users
+  - **The Road Ahead:** Moving from prototypes to production-ready solutions
+- Understand the importance of using AI wisely by selecting appropriate models for different tasks
+- Explore the AWS AI toolbox, including **AWS Lambda**, **Amazon Bedrock**, and **Amazon Bedrock AgentCore**
+- Learn why enterprise AI requires more than just an AI model, including data pipelines, security, reliability, and scalability
+- Examine the restaurant business scenario, from a home-kitchen prototype to an enterprise restaurant chain and centralized cloud kitchen
 
 ### Key Takeaways
 
-#### Design Mindset
+#### AI Agent Development
 
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
+- Understand the importance of observability when monitoring and troubleshooting AI agents
+- Recognize the differences between short-term and long-term memory
+- Understand how memory improves context retention and personalization across sessions
+- Learn how AgentCore Gateway and Identity support secure agent-to-tool interactions
+- Recognize the role of AgentCore Runtime in deploying and scaling AI agents
 
-#### Technical Architecture
+#### AWS Architecture and Services
 
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
+- Understand the capabilities of **Amazon Bedrock AgentCore** and its components
+- Learn how AWS services support agent execution, memory management, monitoring, and authorization
+- Recognize the importance of integrating security and identity management into AI architectures
+- Understand how AWS Lambda, Amazon Bedrock, and AgentCore can support different stages of enterprise AI applications
 
-#### Modernization Strategy
+#### Enterprise AI Implementation
 
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
+- Understand the differences between academic AI prototypes and enterprise production systems
+- Recognize the importance of reliability, security, scalability, and cost efficiency
+- Learn how to select appropriate AI models based on specific tasks
+- Understand the value of consolidating multiple specialized agents into a unified platform
+- Recognize the importance of building a complete AI solution rather than focusing only on the model
 
 ### Applying to Work
 
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
+- Apply **Amazon Bedrock AgentCore Observability** concepts when monitoring agent execution and troubleshooting unexpected behavior
+- Consider short-term and long-term memory when designing AI applications that require context retention across sessions
+- Use appropriate identity and authorization mechanisms when connecting agents to external APIs and services
+- Consider AgentCore Runtime when designing scalable AI agent deployments
+- Evaluate security, reliability, scalability, and cost efficiency before deploying AI solutions into production
+- Select AI models and AWS services based on specific application requirements rather than using a single approach for every task
 
 ### Event Experience
 
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
+Attending **Cloud Mastery** provided an opportunity to deepen my understanding of AWS services and their applications in building enterprise-ready AI solutions. The sessions covered practical aspects of AI agent development, particularly observability, memory management, identity, and runtime deployment through Amazon Bedrock AgentCore.
 
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
+The enterprise AI presentations also provided valuable perspectives on the challenges of moving from prototypes to production environments. Through real-world examples such as Cox Automotive and the restaurant business scenario, I gained a better understanding of how scalability, security, reliability, and cost efficiency influence enterprise architecture decisions.
 
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
+> Cloud Mastery expanded my knowledge of Amazon Bedrock AgentCore and enterprise AI architecture while helping me better understand the technical and operational considerations involved in deploying scalable AI solutions.
 
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
-
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
-
-#### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
-
-#### Some event photos
-*Add your event photos here*  
-
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+![Cloud Mastery event](/images/4-EventParticipated/4.1-Cloud-Mastery/event-image.jpg)

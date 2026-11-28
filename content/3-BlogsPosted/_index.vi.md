@@ -1,22 +1,18 @@
 ---
-title: "Các bài blogs đã đăng"
-date: 2024-01-01
+title: "Các bài blog đã đăng"
+date: 2026-11-23
 weight: 3
 chapter: false
 pre: " <b> 3. </b> "
 ---
 
-{{% notice warning %}}  
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
+Các bài viết về xử lý dữ liệu mạng xã hội và thiết kế hệ thống có tính sẵn sàng cao trên AWS.
 
-Tại đây sẽ là phần liệt kê, giới thiệu các blogs mà các bạn đã đăng trên [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj). Ví dụ:
+### [Blog 1 - Phân tích dữ liệu mạng xã hội với Amazon Bedrock](3.1-blog1/)
+Tổng quan quy trình phân tích dữ liệu mạng xã hội theo hướng sự kiện với Amazon Bedrock, SQS, Lambda, Step Functions, S3, Athena và QuickSight.
 
-###  [Blog 1 - SESSION POLICIES TRONG AMAZON EKS POD IDENTITY](3.1-Blog1/)
-Blog này giới thiệu Amazon EKS Pod Identity vừa bổ sung tính năng session policies, cho phép bạn thu hẹp quyền IAM một cách linh hoạt và chính xác cho từng pod mà không cần tạo thêm nhiều IAM roles riêng biệt. Đây là bước tiến quan trọng giúp áp dụng nguyên tắc least privilege hiệu quả hơn trong môi trường Kubernetes quy mô lớn.
+### [Blog 2 - Xây dựng pipeline thu thập dữ liệu mạng xã hội trên AWS](3.2-blog2/)
+Tổng quan quy trình phi máy chủ theo hướng sự kiện để thu thập, chuẩn hóa và lưu trữ dữ liệu mạng xã hội với EventBridge, SQS, Step Functions, Lambda, DynamoDB, Comprehend và S3.
 
-###  [Blog 2 - ...](3.2-Blog2/)
-Blog này giới thiệu Amazon EKS Pod Identity vừa bổ sung tính năng session policies, cho phép bạn thu hẹp quyền IAM một cách linh hoạt và chính xác cho từng pod mà không cần tạo thêm nhiều IAM roles riêng biệt. Đây là bước tiến quan trọng giúp áp dụng nguyên tắc least privilege hiệu quả hơn trong môi trường Kubernetes quy mô lớn.
-
-###  [Blog 3 - ...](3.3-Blog3/)
-Blog này giới thiệu Amazon EKS Pod Identity vừa bổ sung tính năng session policies, cho phép bạn thu hẹp quyền IAM một cách linh hoạt và chính xác cho từng pod mà không cần tạo thêm nhiều IAM roles riêng biệt. Đây là bước tiến quan trọng giúp áp dụng nguyên tắc least privilege hiệu quả hơn trong môi trường Kubernetes quy mô lớn.
+### [Blog 3 - Availability Zone trong AWS là gì?](3.3-blog3/)
+Giải thích Region, Availability Zone, Multi-AZ, Multi-Region, tính sẵn sàng cao và các đánh đổi về chi phí, khả năng phục hồi.

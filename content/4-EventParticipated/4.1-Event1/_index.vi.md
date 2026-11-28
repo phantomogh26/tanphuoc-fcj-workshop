@@ -1,125 +1,121 @@
 ---
-title: "Event 1"
-date: 2024-01-01
+title: "Cloud Mastery"
+date: 2026-11-14
 weight: 1
 chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
+# Bài thu hoạch sự kiện “Cloud Mastery”
 
-# Bài thu hoạch “GenAI-powered App-DB Modernization workshop”
+### Mục tiêu sự kiện
 
-### Mục Đích Của Sự Kiện
+- Tìm hiểu cách xây dựng, triển khai và quản lý tác nhân AI bằng **Amazon Bedrock AgentCore**.
+- Khám phá khả năng quan sát, quản lý bộ nhớ, quản lý danh tính và môi trường thực thi của tác nhân.
+- Tìm hiểu cách tích hợp tác nhân AI với các hệ thống doanh nghiệp và công cụ bên ngoài.
+- Hiểu những thách thức khi ứng dụng AI trong doanh nghiệp.
+- Tìm hiểu cách cải thiện khả năng mở rộng, bảo mật, độ tin cậy và hiệu quả chi phí của hệ thống AI.
 
-- Chia sẻ best practices trong thiết kế ứng dụng hiện đại
-- Giới thiệu phương pháp DDD và event-driven architecture
-- Hướng dẫn lựa chọn compute services phù hợp
-- Giới thiệu công cụ AI hỗ trợ development lifecycle
+### Nội dung nổi bật
 
-### Danh Sách Diễn Giả
+#### Hiệu năng tác nhân và tình trạng dịch vụ
 
-- **Jignesh Shah** - Director, Open Source Databases
-- **Erica Liu** - Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** - Assc. Specialist SA, Serverless Amazon Web Services
+- Hiểu vì sao việc theo dõi hiệu năng tác nhân đòi hỏi khả năng quan sát toàn bộ quá trình thực thi.
+- Tìm hiểu **Amazon Bedrock AgentCore Observability**.
+- Theo dõi quá trình thực thi bằng dấu vết (trace), các bước trong dấu vết (span) và dữ liệu đo đạc (telemetry).
+- Theo dõi các chỉ số hiệu năng, lượng token sử dụng và độ trễ.
+- Phát hiện lỗi và xử lý sự cố ở từng bước thực thi.
+- Hiểu vai trò của khả năng quan sát đối với việc tuân thủ, truy vết và phân tích nguyên nhân gốc rễ.
 
-### Nội Dung Nổi Bật
+#### AgentCore Memory và khả năng ghi nhớ ngữ cảnh
 
-#### Đưa ra các ảnh hưởng tiêu cực của kiến trúc ứng dụng cũ
+- Phân biệt **bộ nhớ ngắn hạn** và **bộ nhớ dài hạn**.
+- Tìm hiểu cách tác nhân lưu và truy xuất thông tin qua nhiều phiên.
+- Tìm hiểu bộ nhớ ngữ nghĩa và bộ nhớ tình tiết.
+- Hiểu các bước trích xuất, tổng hợp và truy xuất thông tin đã lưu.
+- Tìm hiểu cách tổ chức bộ nhớ theo không gian tên (namespace) và cách cô lập dữ liệu.
+- Tìm hiểu cách AgentCore Memory tự động quản lý bộ nhớ và giúp tác nhân sử dụng ngữ cảnh khi tương tác.
+- Nhận diện các thách thức thường gặp về độ chính xác khi truy xuất, quyền riêng tư, bảo mật và khả năng quan sát.
 
-- Thời gian release sản phẩm lâu → Mất doanh thu/bỏ lỡ cơ hội
-- Hoạt động kém hiệu quả → Mất năng suất, tốn kém chi phí
-- Không tuân thủ các quy định về bảo mật → Mất an ninh, uy tín
+#### Cấp quyền truy cập trong Bedrock AgentCore Gateway
 
-#### Chuyển đổi sang kiến trúc ứng dụng mới - Microservice Architecture
+- Tìm hiểu cách **Amazon Bedrock AgentCore Gateway** kết nối tác nhân AI với công cụ và API bên ngoài.
+- Khám phá quy trình cấp quyền cho yêu cầu đi vào và đi ra.
+- Tìm hiểu cách OAuth 2.0 và mã thông báo JWT hỗ trợ truy cập an toàn.
+- Hiểu cách xác định danh tính của khối lượng công việc và trao đổi mã thông báo.
+- Tìm hiểu cách **AgentCore Identity** quản lý thông tin xác thực, cấp quyền và bảo vệ quyền truy cập tài nguyên bên ngoài.
 
-Chuyển đổi thành hệ thống modular – từng chức năng là một **dịch vụ độc lập** giao tiếp với nhau qua **sự kiện** với 3 trụ cột cốt lõi:
+#### Xây dựng và mở rộng tác nhân với AgentCore Runtime và Strands
 
-- **Queue Management**: Xử lý tác vụ bất đồng bộ
-- **Caching Strategy:** Tối ưu performance
-- **Message Handling:** Giao tiếp linh hoạt giữa services
+- Tìm hiểu kiến trúc của **Amazon Bedrock AgentCore Runtime**.
+- Khám phá cách triển khai **Strands Agents** bằng AgentCore Runtime.
+- Tìm hiểu kiến trúc chung của tác nhân và các thành phần xử lý yêu cầu đi vào, đi ra.
+- Hiểu cách tác nhân tương tác với công cụ và dịch vụ bên ngoài.
+- Tìm hiểu mã thông báo truy cập cho khối lượng công việc và cách thực thi tác nhân an toàn.
+- Tìm hiểu cách mở rộng khối lượng công việc của tác nhân mà vẫn giữ môi trường thực thi nhất quán.
 
-#### Domain-Driven Design (DDD)
+#### Ứng dụng AI từ từng tác nhân đến quy mô doanh nghiệp
 
-- **Phương pháp 4 bước**: Xác định domain events → sắp xếp timeline → identify actors → xác định bounded contexts
-- **Case study bookstore**: Minh họa cách áp dụng DDD thực tế
-- **Context mapping**: 7 patterns tích hợp bounded contexts
+- Tìm hiểu các thách thức khi mở rộng tác nhân AI trong doanh nghiệp.
+- Xem trường hợp của Cox Automotive về bảo mật và khả năng mở rộng.
+- Tìm hiểu cách hợp nhất nhiều tác nhân chuyên biệt trên một nền tảng chung.
+- Xem quá trình chuyển từ các tác nhân hỗ trợ riêng lẻ sang nền tảng quản lý tập trung.
+- Hiểu cách tự động hóa bằng AI cải thiện hiệu quả vận hành và giảm công việc thủ công.
+- Khám phá ứng dụng AI trong hỗ trợ khách hàng và vận hành doanh nghiệp.
 
-#### Event-Driven Architecture
+#### Xây dựng giải pháp AI doanh nghiệp với AWS qua ví dụ chuỗi nhà hàng
 
-- **3 patterns tích hợp**: Publish/Subscribe, Point-to-point, Streaming
-- **Lợi ích**: Loose coupling, scalability, resilience
-- **So sánh sync vs async**: Hiểu rõ trade-offs (sự đánh đổi)
+- Hiểu khoảng cách giữa dự án AI trong học tập và yêu cầu thực tế của doanh nghiệp.
+- Tìm hiểu bốn khía cạnh khi xây dựng AI cho doanh nghiệp:
+  - **Điện toán đám mây:** Nền tảng hạ tầng và vận hành.
+  - **Bốn yếu tố cốt lõi:** Độ tin cậy, bảo mật, khả năng mở rộng và hiệu quả chi phí.
+  - **Quy trình AI:** Kết nối dữ liệu, mô hình, tính năng và người dùng.
+  - **Lộ trình triển khai:** Đưa nguyên mẫu thành giải pháp sẵn sàng vận hành thực tế.
+- Hiểu tầm quan trọng của việc chọn mô hình AI phù hợp với từng tác vụ.
+- Tìm hiểu bộ công cụ AI trên AWS, gồm **AWS Lambda**, **Amazon Bedrock** và **Amazon Bedrock AgentCore**.
+- Hiểu các yêu cầu của một hệ thống AI doanh nghiệp, từ mô hình và quy trình xử lý dữ liệu đến bảo mật, độ tin cậy và khả năng mở rộng.
+- Phân tích tình huống phát triển từ nguyên mẫu tại bếp gia đình thành chuỗi nhà hàng với bếp trung tâm phục vụ đơn trực tuyến.
 
-#### Compute Evolution
+### Bài học rút ra
 
-- **Shared Responsibility Model**: Từ EC2 → ECS → Fargate → Lambda
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value
-- **Functions vs Containers**: Criteria lựa chọn phù hợp
+#### Phát triển tác nhân AI
 
-#### Amazon Q Developer
+- Hiểu vai trò của khả năng quan sát khi theo dõi và xử lý sự cố của tác nhân AI.
+- Phân biệt mục đích của bộ nhớ ngắn hạn và dài hạn.
+- Hiểu cách bộ nhớ giúp duy trì ngữ cảnh và cá nhân hóa trải nghiệm qua nhiều phiên.
+- Tìm hiểu cách AgentCore Gateway và Identity bảo vệ tương tác giữa tác nhân và công cụ.
+- Nắm vai trò của AgentCore Runtime trong việc triển khai và mở rộng tác nhân AI.
 
-- **SDLC automation**: Từ planning đến maintenance
-- **Code transformation**: Java upgrade, .NET modernization
-- **AWS Transform agents**: VMware, Mainframe, .NET migration
+#### Kiến trúc và dịch vụ AWS
 
-### Những Gì Học Được
+- Hiểu khả năng của **Amazon Bedrock AgentCore** và các thành phần của dịch vụ.
+- Tìm hiểu cách các dịch vụ AWS hỗ trợ thực thi tác nhân, quản lý bộ nhớ, theo dõi và cấp quyền.
+- Nhận ra tầm quan trọng của việc tích hợp bảo mật và quản lý danh tính vào kiến trúc AI.
+- Hiểu cách AWS Lambda, Amazon Bedrock và AgentCore hỗ trợ các giai đoạn khác nhau của ứng dụng AI doanh nghiệp.
 
-#### Tư Duy Thiết Kế
+#### Triển khai AI trong doanh nghiệp
 
-- **Business-first approach**: Luôn bắt đầu từ business domain, không phải technology
-- **Ubiquitous language**: Importance của common vocabulary giữa business và tech teams
-- **Bounded contexts**: Cách identify và manage complexity trong large systems
+- Phân biệt yêu cầu của nguyên mẫu trong học tập và hệ thống đang vận hành tại doanh nghiệp.
+- Nhận ra tầm quan trọng của độ tin cậy, bảo mật, khả năng mở rộng và hiệu quả chi phí.
+- Tìm hiểu cách chọn mô hình AI theo từng tác vụ.
+- Hiểu lợi ích của việc hợp nhất các tác nhân chuyên biệt trên một nền tảng chung.
+- Nhận ra rằng mô hình là một thành phần trong giải pháp AI hoàn chỉnh.
 
-#### Kiến Trúc Kỹ Thuật
+### Ứng dụng vào công việc
 
-- **Event storming technique**: Phương pháp thực tế để mô hình hóa quy trình kinh doanh
-- Sử dụng **Event-driven communication** thay vì synchronous calls
-- **Integration patterns**: Hiểu khi nào dùng sync, async, pub/sub, streaming
-- **Compute spectrum**: Criteria chọn từ VM → containers → serverless
+- Áp dụng các khái niệm từ **Amazon Bedrock AgentCore Observability** khi theo dõi tác nhân và xử lý hành vi bất thường.
+- Cân nhắc bộ nhớ ngắn hạn và dài hạn cho ứng dụng AI cần duy trì ngữ cảnh qua nhiều phiên.
+- Chọn cơ chế quản lý danh tính và cấp quyền phù hợp khi kết nối tác nhân với API và dịch vụ bên ngoài.
+- Cân nhắc AgentCore Runtime khi thiết kế hệ thống tác nhân AI cần mở rộng.
+- Đánh giá bảo mật, độ tin cậy, khả năng mở rộng và hiệu quả chi phí trước khi đưa giải pháp AI vào vận hành thực tế.
+- Chọn mô hình AI và dịch vụ AWS theo yêu cầu cụ thể của từng ứng dụng.
 
-#### Chiến Lược Hiện Đại Hóa
+### Trải nghiệm khi tham gia sự kiện
 
-- **Phased approach**: Không rush, phải có roadmap rõ ràng
-- **7Rs framework**: Nhiều con đường khác nhau tùy thuộc vào đặc điểm của mỗi ứng dụng
-- **ROI measurement**: Cost reduction + business agility
+Tham gia **Cloud Mastery** giúp tôi hiểu sâu hơn về các dịch vụ AWS và cách ứng dụng chúng để xây dựng giải pháp AI cho doanh nghiệp. Các phiên trình bày đi vào những khía cạnh thực tế khi phát triển tác nhân AI với Amazon Bedrock AgentCore, đặc biệt là khả năng quan sát, quản lý bộ nhớ, danh tính và triển khai môi trường thực thi.
 
-### Ứng Dụng Vào Công Việc
+Các phiên về AI doanh nghiệp giúp tôi hiểu rõ hơn những khó khăn khi đưa nguyên mẫu vào vận hành thực tế. Qua ví dụ từ Cox Automotive và tình huống chuỗi nhà hàng, tôi thấy khả năng mở rộng, bảo mật, độ tin cậy và hiệu quả chi phí ảnh hưởng trực tiếp đến các quyết định về kiến trúc.
 
-- **Áp dụng DDD** cho project hiện tại: Event storming sessions với business team
-- **Refactor microservices**: Sử dụng bounded contexts để identify service boundaries
-- **Implement event-driven patterns**: Thay thế một số sync calls bằng async messaging
-- **Serverless adoption**: Pilot AWS Lambda cho một số use cases phù hợp
-- **Try Amazon Q Developer**: Integrate vào development workflow để boost productivity
+> Cloud Mastery mở rộng hiểu biết của tôi về Amazon Bedrock AgentCore, kiến trúc AI doanh nghiệp và các yêu cầu kỹ thuật, vận hành khi triển khai giải pháp AI có khả năng mở rộng.
 
-### Trải nghiệm trong event
-
-Tham gia workshop **“GenAI-powered App-DB Modernization”** là một trải nghiệm rất bổ ích, giúp tôi có cái nhìn toàn diện về cách hiện đại hóa ứng dụng và cơ sở dữ liệu bằng các phương pháp và công cụ hiện đại. Một số trải nghiệm nổi bật:
-
-#### Học hỏi từ các diễn giả có chuyên môn cao
-- Các diễn giả đến từ AWS và các tổ chức công nghệ lớn đã chia sẻ **best practices** trong thiết kế ứng dụng hiện đại.
-- Qua các case study thực tế, tôi hiểu rõ hơn cách áp dụng **Domain-Driven Design (DDD)** và **Event-Driven Architecture** vào các project lớn.
-
-#### Trải nghiệm kỹ thuật thực tế
-- Tham gia các phiên trình bày về **event storming** giúp tôi hình dung cách **mô hình hóa quy trình kinh doanh** thành các domain events.
-- Học cách **phân tách microservices** và xác định **bounded contexts** để quản lý sự phức tạp của hệ thống lớn.
-- Hiểu rõ trade-offs giữa **synchronous và asynchronous communication** cũng như các pattern tích hợp như **pub/sub, point-to-point, streaming**.
-
-#### Ứng dụng công cụ hiện đại
-- Trực tiếp tìm hiểu về **Amazon Q Developer**, công cụ AI hỗ trợ SDLC từ lập kế hoạch đến maintenance.
-- Học cách **tự động hóa code transformation** và pilot serverless với **AWS Lambda**, từ đó nâng cao năng suất phát triển.
-
-#### Kết nối và trao đổi
-- Workshop tạo cơ hội trao đổi trực tiếp với các chuyên gia, đồng nghiệp và team business, giúp **nâng cao ngôn ngữ chung (ubiquitous language)** giữa business và tech.
-- Qua các ví dụ thực tế, tôi nhận ra tầm quan trọng của **business-first approach**, luôn bắt đầu từ nhu cầu kinh doanh thay vì chỉ tập trung vào công nghệ.
-
-#### Bài học rút ra
-- Việc áp dụng DDD và event-driven patterns giúp giảm **coupling**, tăng **scalability** và **resilience** cho hệ thống.
-- Chiến lược hiện đại hóa cần **phased approach** và đo lường **ROI**, không nên vội vàng chuyển đổi toàn bộ hệ thống.
-- Các công cụ AI như Amazon Q Developer có thể **boost productivity** nếu được tích hợp vào workflow phát triển hiện tại.
-
-#### Một số hình ảnh khi tham gia sự kiện
-* Thêm các hình ảnh của các bạn tại đây
-> Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp tôi thay đổi cách tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả hơn giữa các team.
+![Hình ảnh tại sự kiện Cloud Mastery](/images/4-EventParticipated/4.1-Cloud-Mastery/event-image.jpg)

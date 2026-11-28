@@ -1,125 +1,119 @@
 ---
-title: "Event 2"
-date: 2024-01-01
-weight: 1
+title: "Fireside Chat with Dr. Werner"
+date: 2026-10-02
+weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
+# Bài thu hoạch sự kiện “Fireside Chat with Dr. Werner”
 
-# Bài thu hoạch “GenAI-powered App-DB Modernization workshop”
+### Mục tiêu sự kiện
 
-### Mục Đích Của Sự Kiện
+- Tìm hiểu quá trình phát triển của **điện toán đám mây** và tương lai của AI.
+- Hiểu những thách thức khi xây dựng và vận hành hệ thống trên quy mô toàn cầu.
+- Tìm hiểu các nguyên tắc kỹ thuật đứng sau hạ tầng phân tán của Amazon.
+- Tìm hiểu cách AI đang thay đổi ngành kỹ thuật phần mềm và vai trò của lập trình viên.
+- Hiểu tầm quan trọng của tư duy hệ thống, tinh thần chịu trách nhiệm, giao tiếp và học tập liên tục.
+- Trao đổi góc nhìn với các chuyên gia công nghệ và cộng đồng lập trình viên.
 
-- Chia sẻ best practices trong thiết kế ứng dụng hiện đại
-- Giới thiệu phương pháp DDD và event-driven architecture
-- Hướng dẫn lựa chọn compute services phù hợp
-- Giới thiệu công cụ AI hỗ trợ development lifecycle
+### Nội dung nổi bật
 
-### Danh Sách Diễn Giả
+#### Sự phát triển của điện toán đám mây và những bài học từ Amazon
 
-- **Jignesh Shah** - Director, Open Source Databases
-- **Erica Liu** - Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** - Assc. Specialist SA, Serverless Amazon Web Services
+- Tìm hiểu những thách thức về hạ tầng mà Amazon gặp phải khi quy mô vận hành tăng lên.
+- Hiểu vì sao cơ sở dữ liệu quan hệ truyền thống gặp khó khăn trước lưu lượng và khối lượng công việc ngày càng lớn của Amazon.
+- Tìm hiểu sự cố cơ sở dữ liệu nghiêm trọng trong mùa mua sắm cuối năm đã gây thiệt hại đáng kể cho hoạt động kinh doanh.
+- Hiểu cách Amazon phân tích mẫu truy cập cơ sở dữ liệu:
+  - **70%** là truy vấn đơn giản theo cặp khóa và giá trị.
+  - **20%** là truy vấn liên quan đến các bảng riêng lẻ, độc lập với nhau.
+  - **10%** là thao tác thực sự cần đến khả năng của cơ sở dữ liệu quan hệ.
+- Tìm hiểu cách những phát hiện này ảnh hưởng đến quyết định tự xây dựng công nghệ lưu trữ khóa và giá trị phân tán của Amazon.
+- Hiểu nguồn gốc của **Amazon DynamoDB** và tầm quan trọng của việc thiết kế hạ tầng theo nhu cầu thực tế.
+- Nhận ra vì sao hệ thống quy mô lớn đôi khi cần giải pháp được xây dựng riêng cho một mục đích cụ thể.
 
-### Nội Dung Nổi Bật
+#### Xây dựng hệ thống đáng tin cậy trên quy mô toàn cầu
 
-#### Đưa ra các ảnh hưởng tiêu cực của kiến trúc ứng dụng cũ
+- Tìm hiểu các nguyên tắc kỹ thuật giúp hệ thống phân tán có tính sẵn sàng cao và khả năng phục hồi.
+- Khám phá bốn phương pháp vận hành quan trọng của Amazon:
+  - **Đo ở phân vị 99,9:** Độ trễ trung bình có thể che khuất trải nghiệm của người dùng gặp phản hồi chậm. Chỉ số như P99.9 giúp phát hiện các trường hợp này.
+  - **Mọi thành phần đều có thể gặp sự cố:** Thiết kế hệ thống với giả định rằng từng thành phần và hạ tầng đều có thể hỏng trong quá trình vận hành.
+  - **GameDays:** Chủ động mô phỏng sự cố để đánh giá khả năng chịu lỗi, chuyển đổi dự phòng tự động và phục hồi.
+  - **Trả theo mức sử dụng:** Hiểu cách điện toán đám mây thay đổi mô hình chi phí CNTT khi khách hàng trả tiền theo lượng tài nguyên thực tế sử dụng.
+- Nhận ra tầm quan trọng của việc tự động hóa quá trình phục hồi để giảm phụ thuộc vào thao tác thủ công.
+- Hiểu cách kỷ luật vận hành giúp duy trì độ tin cậy lâu dài của hệ thống.
 
-- Thời gian release sản phẩm lâu → Mất doanh thu/bỏ lỡ cơ hội
-- Hoạt động kém hiệu quả → Mất năng suất, tốn kém chi phí
-- Không tuân thủ các quy định về bảo mật → Mất an ninh, uy tín
+#### Hình mẫu “Renaissance Developer” trong thời đại AI
 
-#### Chuyển đổi sang kiến trúc ứng dụng mới - Microservice Architecture
+- Tìm hiểu cách AI thay đổi các kỹ năng mà kỹ sư phần mềm cần để làm việc hiệu quả.
+- Khám phá năm phẩm chất của **Renaissance Developer**, hình mẫu lập trình viên có kiến thức đa lĩnh vực:
+  - **Tò mò và học tập liên tục:** Học công nghệ mới, thử nghiệm công cụ chưa quen và thích nghi với những thay đổi trong cách làm kỹ thuật.
+  - **Tư duy hệ thống:** Hiểu kiến trúc tổng thể và cách từng thành phần tương tác trong hệ thống phức tạp.
+  - **Tinh thần chịu trách nhiệm:** Chịu trách nhiệm về phần mềm mình xây dựng, từ độ tin cậy và bảo mật đến cách phần mềm hoạt động trong thực tế.
+  - **Năng lực hình chữ T:** Có chuyên môn sâu trong một lĩnh vực kỹ thuật và kiến thức rộng ở các lĩnh vực liên quan.
+  - **Kỹ năng giao tiếp:** Hiểu yêu cầu của khách hàng, xác định vấn đề kinh doanh thực tế và truyền đạt các quyết định kỹ thuật.
+- Hiểu nguyên tắc **“Bạn xây dựng hệ thống thì bạn chịu trách nhiệm về hệ thống đó.”**
+- Nhận ra trách nhiệm của lập trình viên đối với cả mã do AI tạo ra.
+- Hiểu vì sao kỹ sư cần nắm các nguyên tắc rộng hơn từng ngôn ngữ lập trình hay framework cụ thể.
+- Tìm hiểu cách kết hợp chuyên môn sâu và kiến thức rộng để đưa ra quyết định kiến trúc tốt hơn.
 
-Chuyển đổi thành hệ thống modular – từng chức năng là một **dịch vụ độc lập** giao tiếp với nhau qua **sự kiện** với 3 trụ cột cốt lõi:
+#### AI và năng suất phát triển phần mềm
 
-- **Queue Management**: Xử lý tác vụ bất đồng bộ
-- **Caching Strategy:** Tối ưu performance
-- **Message Handling:** Giao tiếp linh hoạt giữa services
+- Hiểu cách AI rút ngắn thời gian xây dựng nguyên mẫu và thử nghiệm ý tưởng.
+- Tìm hiểu cách một số công việc phát triển từng mất nhiều tuần có thể hoàn thành trong vài giờ khi có AI hỗ trợ.
+- Sử dụng AI để tăng năng suất và tiếp tục dựa vào phán đoán chuyên môn khi ra quyết định.
+- Hiểu các hạn chế của mã do AI tạo ra, gồm lỗ hổng bảo mật tiềm ẩn, tình huống biên và hiệu năng kém.
+- Nhận ra tầm quan trọng của việc rà soát, xác thực và kiểm thử kết quả do AI tạo ra trước khi triển khai thực tế.
+- Hiểu vì sao khả năng phán đoán, sáng tạo, đồng cảm và tinh thần trách nhiệm nghề nghiệp vẫn cần thiết.
+- Nhận ra giá trị của việc học và thử nghiệm công nghệ mới khi công cụ và cách làm thay đổi.
 
-#### Domain-Driven Design (DDD)
+### Bài học rút ra
 
-- **Phương pháp 4 bước**: Xác định domain events → sắp xếp timeline → identify actors → xác định bounded contexts
-- **Case study bookstore**: Minh họa cách áp dụng DDD thực tế
-- **Context mapping**: 7 patterns tích hợp bounded contexts
+#### Kiến trúc đám mây và hệ thống phân tán
 
-#### Event-Driven Architecture
+- Hiểu cách những giới hạn hạ tầng thực tế thúc đẩy sự ra đời của công nghệ mới như DynamoDB.
+- Chọn giải pháp lưu trữ dữ liệu dựa trên cách ứng dụng thực sự truy cập và xử lý dữ liệu.
+- Nắm các nguyên tắc về tính sẵn sàng cao, khả năng chịu lỗi và phục hồi tự động.
+- Hiểu vì sao các chỉ số độ trễ ở phân vị cao quan trọng khi đánh giá hiệu năng hệ thống.
+- Nhận ra giá trị của việc mô phỏng sự cố và kiểm tra khả năng vận hành thường xuyên qua GameDays.
+- Hiểu cách mô hình trả theo mức sử dụng ảnh hưởng đến kế hoạch hạ tầng và quản lý chi phí.
 
-- **3 patterns tích hợp**: Publish/Subscribe, Point-to-point, Streaming
-- **Lợi ích**: Loose coupling, scalability, resilience
-- **So sánh sync vs async**: Hiểu rõ trade-offs (sự đánh đổi)
+#### Kỹ thuật phần mềm trong thời đại AI
 
-#### Compute Evolution
+- Hiểu cách AI thay đổi quy trình phát triển và vì sao kiến thức kỹ thuật nền tảng vẫn quan trọng.
+- Nhận ra vai trò của tư duy hệ thống khi thiết kế ứng dụng phức tạp.
+- Hiểu trách nhiệm của kỹ sư đối với chất lượng phần mềm và cách phần mềm hoạt động khi triển khai thực tế.
+- Phát triển đồng thời chuyên môn kỹ thuật sâu và kiến thức rộng ở các lĩnh vực liên quan.
+- Xem giao tiếp là một kỹ năng kỹ thuật thiết yếu, nhất là khi chuyển yêu cầu kinh doanh thành giải pháp.
+- Duy trì việc học tập khi công nghệ và công cụ phát triển thay đổi nhanh.
 
-- **Shared Responsibility Model**: Từ EC2 → ECS → Fargate → Lambda
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value
-- **Functions vs Containers**: Criteria lựa chọn phù hợp
+#### AI và năng suất của lập trình viên
 
-#### Amazon Q Developer
+- Nhận ra cách AI đẩy nhanh việc tạo nguyên mẫu và phát triển phần mềm.
+- Hiểu tầm quan trọng của việc con người kiểm tra mã do AI tạo ra.
+- Đánh giá giải pháp do AI đề xuất về tính đúng đắn, bảo mật, hiệu năng và khả năng bảo trì.
+- Sử dụng AI như công cụ hỗ trợ phát triển và chịu trách nhiệm về kết quả kỹ thuật.
 
-- **SDLC automation**: Từ planning đến maintenance
-- **Code transformation**: Java upgrade, .NET modernization
-- **AWS Transform agents**: VMware, Mainframe, .NET migration
+### Ứng dụng vào công việc
 
-### Những Gì Học Được
+- Xem xét mẫu truy cập dữ liệu và yêu cầu của ứng dụng khi chọn cơ sở dữ liệu và thiết kế lưu trữ.
+- Áp dụng nguyên tắc chịu lỗi khi thiết kế hệ thống trên AWS để sự cố ở một thành phần không làm gián đoạn toàn bộ dịch vụ.
+- Theo dõi độ trễ ở các phân vị cao cùng những chỉ số hiệu năng khác, bên cạnh thời gian phản hồi trung bình.
+- Cân nhắc mô phỏng sự cố và cơ chế phục hồi tự động khi đánh giá độ tin cậy của hệ thống.
+- Dùng công cụ AI để tăng tốc tạo nguyên mẫu, phát triển và thử nghiệm với sự giám sát của con người.
+- Kiểm tra và kiểm thử kỹ mã do AI tạo ra trước khi tích hợp vào ứng dụng.
+- Mở rộng hiểu biết về kiến trúc hệ thống, cơ sở dữ liệu, mạng, bảo mật và thiết kế ứng dụng.
+- Cải thiện kỹ năng giao tiếp để hiểu yêu cầu, xác định đúng vấn đề và giải thích các đánh đổi kỹ thuật.
+- Chịu trách nhiệm với hệ thống trong suốt vòng đời, từ triển khai và giám sát đến xử lý sự cố và bảo trì.
 
-#### Tư Duy Thiết Kế
+### Trải nghiệm khi tham gia sự kiện
 
-- **Business-first approach**: Luôn bắt đầu từ business domain, không phải technology
-- **Ubiquitous language**: Importance của common vocabulary giữa business và tech teams
-- **Bounded contexts**: Cách identify và manage complexity trong large systems
+Tham gia **Fireside Chat with Dr. Werner** giúp tôi tiếp cận góc nhìn của một trong những người có nhiều đóng góp cho điện toán đám mây hiện đại. Buổi trao đổi đề cập đến quá trình phát triển hạ tầng của Amazon, các nguyên tắc kỹ thuật và những quyết định khi xây dựng hệ thống vận hành trên quy mô toàn cầu.
 
-#### Kiến Trúc Kỹ Thuật
+Chủ đề tôi thấy đặc biệt thú vị là nguồn gốc của DynamoDB. Câu chuyện cho thấy những giới hạn hạ tầng thực tế có thể thúc đẩy đổi mới công nghệ. Tôi cũng hiểu rõ hơn tầm quan trọng của việc phân tích mẫu sử dụng, chọn công nghệ phù hợp và thiết kế hệ thống hướng đến độ tin cậy, khả năng mở rộng.
 
-- **Event storming technique**: Phương pháp thực tế để mô hình hóa quy trình kinh doanh
-- Sử dụng **Event-driven communication** thay vì synchronous calls
-- **Integration patterns**: Hiểu khi nào dùng sync, async, pub/sub, streaming
-- **Compute spectrum**: Criteria chọn từ VM → containers → serverless
+Cuộc trao đổi về **Renaissance Developer** cũng để lại cho tôi một bài học. Khi AI ngày càng ảnh hưởng đến cách phát triển phần mềm, kỹ sư cần kết hợp kiến thức chuyên môn với tư duy hệ thống, khả năng giao tiếp, sự tò mò và tinh thần chịu trách nhiệm. AI giúp đẩy nhanh quá trình phát triển, còn những người xây dựng phần mềm vẫn chịu trách nhiệm về sản phẩm cuối cùng.
 
-#### Chiến Lược Hiện Đại Hóa
+> Fireside Chat with Dr. Werner giúp tôi hiểu thêm về hệ thống phân tán, phương pháp vận hành và tương lai của kỹ thuật phần mềm. Buổi trao đổi nhắc tôi tiếp tục học hỏi, rèn tư duy hệ thống và chịu trách nhiệm về các giải pháp mình xây dựng trong thời đại AI.
 
-- **Phased approach**: Không rush, phải có roadmap rõ ràng
-- **7Rs framework**: Nhiều con đường khác nhau tùy thuộc vào đặc điểm của mỗi ứng dụng
-- **ROI measurement**: Cost reduction + business agility
-
-### Ứng Dụng Vào Công Việc
-
-- **Áp dụng DDD** cho project hiện tại: Event storming sessions với business team
-- **Refactor microservices**: Sử dụng bounded contexts để identify service boundaries
-- **Implement event-driven patterns**: Thay thế một số sync calls bằng async messaging
-- **Serverless adoption**: Pilot AWS Lambda cho một số use cases phù hợp
-- **Try Amazon Q Developer**: Integrate vào development workflow để boost productivity
-
-### Trải nghiệm trong event
-
-Tham gia workshop **“GenAI-powered App-DB Modernization”** là một trải nghiệm rất bổ ích, giúp tôi có cái nhìn toàn diện về cách hiện đại hóa ứng dụng và cơ sở dữ liệu bằng các phương pháp và công cụ hiện đại. Một số trải nghiệm nổi bật:
-
-#### Học hỏi từ các diễn giả có chuyên môn cao
-- Các diễn giả đến từ AWS và các tổ chức công nghệ lớn đã chia sẻ **best practices** trong thiết kế ứng dụng hiện đại.
-- Qua các case study thực tế, tôi hiểu rõ hơn cách áp dụng **Domain-Driven Design (DDD)** và **Event-Driven Architecture** vào các project lớn.
-
-#### Trải nghiệm kỹ thuật thực tế
-- Tham gia các phiên trình bày về **event storming** giúp tôi hình dung cách **mô hình hóa quy trình kinh doanh** thành các domain events.
-- Học cách **phân tách microservices** và xác định **bounded contexts** để quản lý sự phức tạp của hệ thống lớn.
-- Hiểu rõ trade-offs giữa **synchronous và asynchronous communication** cũng như các pattern tích hợp như **pub/sub, point-to-point, streaming**.
-
-#### Ứng dụng công cụ hiện đại
-- Trực tiếp tìm hiểu về **Amazon Q Developer**, công cụ AI hỗ trợ SDLC từ lập kế hoạch đến maintenance.
-- Học cách **tự động hóa code transformation** và pilot serverless với **AWS Lambda**, từ đó nâng cao năng suất phát triển.
-
-#### Kết nối và trao đổi
-- Workshop tạo cơ hội trao đổi trực tiếp với các chuyên gia, đồng nghiệp và team business, giúp **nâng cao ngôn ngữ chung (ubiquitous language)** giữa business và tech.
-- Qua các ví dụ thực tế, tôi nhận ra tầm quan trọng của **business-first approach**, luôn bắt đầu từ nhu cầu kinh doanh thay vì chỉ tập trung vào công nghệ.
-
-#### Bài học rút ra
-- Việc áp dụng DDD và event-driven patterns giúp giảm **coupling**, tăng **scalability** và **resilience** cho hệ thống.
-- Chiến lược hiện đại hóa cần **phased approach** và đo lường **ROI**, không nên vội vàng chuyển đổi toàn bộ hệ thống.
-- Các công cụ AI như Amazon Q Developer có thể **boost productivity** nếu được tích hợp vào workflow phát triển hiện tại.
-
-#### Một số hình ảnh khi tham gia sự kiện
-* Thêm các hình ảnh của các bạn tại đây
-> Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp tôi thay đổi cách tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả hơn giữa các team.
+![Hình ảnh tại sự kiện Fireside Chat with Dr. Werner](/images/4-EventParticipated/4.2-Fireside-Chat/event-image.jpg)
