@@ -34,7 +34,7 @@ jobs:
           HUGO_CANONIFYURLS: "true"
         run: |
           site="$RUNNER_TEMP/workshop-site"
-          hugo --minify --baseURL https://macket.io.vn/worklogtanphuoc/ --destination "$site"
+          hugo --minify --baseURL https://macket.io.vn/workshoptanphuoc/ --destination "$site"
           test -s "$site/index.html"
           test -s "$site/vi/index.html"
           test -s "$site/5-workshop/index.html"
