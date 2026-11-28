@@ -1,3 +1,11 @@
+// Sandboxed report pages cannot access browser storage.
+var workshopStorage;
+try {
+  workshopStorage = window.sessionStorage;
+} catch (error) {
+  if (error.name !== "SecurityError") throw error;
+}
+
 // Scrollbar Width function
 function getScrollBarWidth() {
   var inner = document.createElement("p");
@@ -108,7 +116,7 @@ jQuery(document).ready(function () {
     return false;
   });
   jQuery("[data-clear-history-toggle]").on("click", function () {
-    sessionStorage.clear();
+    workshopStorage?.clear();
     location.reload();
     return false;
   });
@@ -138,12 +146,12 @@ jQuery(document).ready(function () {
     if (!value.length) {
       $("ul.topics").removeClass("searched");
       items.css("display", "block");
-      sessionStorage.removeItem("search-value");
+      workshopStorage?.removeItem("search-value");
       $(".highlightable").unhighlight({ element: "mark" });
       return;
     }
 
-    sessionStorage.setItem("search-value", value);
+    workshopStorage?.setItem("search-value", value);
     $(".highlightable")
       .unhighlight({ element: "mark" })
       .highlight(value, { element: "mark" });
@@ -152,7 +160,7 @@ jQuery(document).ready(function () {
 
     jQuery("[data-search-clear]").on("click", function () {
       jQuery("[data-search-input]").val("").trigger("input");
-      sessionStorage.removeItem("search-input");
+      workshopStorage?.removeItem("search-input");
       $(".highlightable").unhighlight({ element: "mark" });
     });
   });
@@ -163,8 +171,8 @@ jQuery(document).ready(function () {
     };
   });
 
-  if (sessionStorage.getItem("search-value")) {
-    var searchValue = sessionStorage.getItem("search-value");
+  if (workshopStorage?.getItem("search-value")) {
+    var searchValue = workshopStorage.getItem("search-value");
     $(document.body).removeClass("searchbox-hidden");
     $("[data-search-input]").val(searchValue);
     $("[data-search-input]").trigger("input");
@@ -393,15 +401,15 @@ jQuery(window).on("load", function () {
   });
 
   // store this page in session
-  sessionStorage.setItem(jQuery("body").data("url"), 1);
+  workshopStorage?.setItem(jQuery("body").data("url"), 1);
 
   // loop through the sessionStorage and see if something should be marked as visited
-  for (var url in sessionStorage) {
-    if (sessionStorage.getItem(url) == 1)
+  for (var url in workshopStorage) {
+    if (workshopStorage.getItem(url) == 1)
       jQuery('[data-nav-id="' + url + '"]').addClass("visited");
   }
 
-  $(".highlightable").highlight(sessionStorage.getItem("search-value"), {
+  $(".highlightable").highlight(workshopStorage?.getItem("search-value") || "", {
     element: "mark",
   });
 });

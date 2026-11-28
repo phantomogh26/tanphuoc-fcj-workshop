@@ -11,7 +11,9 @@ function initLunr() {
   }
 
   // First retrieve the index file
-  $.getJSON(baseurl + "index.json")
+  var indexUrl = new URL(baseurl + "index.json", document.baseURI);
+  indexUrl.pathname = indexUrl.pathname.replace(/\/{2,}/g, "/");
+  $.ajax({ url: indexUrl.href, dataType: "json", crossDomain: true })
     .done(function (index) {
       pagesIndex = index;
       // Set up lunrjs by declaring the fields we use
