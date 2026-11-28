@@ -6,35 +6,21 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
+During the **First Cloud AI Journey (FCAJ)** internship, I applied what I learned about AWS to **Macket**, an application for browsing second-hand electronics listings. The project gave me a concrete way to assess my progress in architecture, implementation, and troubleshooting.
 
-During my internship at **Amazon Web Services Viet Nam Company Limited** from **14/09/2026** to **14/12/2026**, I had the opportunity to learn, practice, and apply the knowledge acquired in school to a real-world working environment.
+### What I accomplished
 
-I participated in the **Workforce Bootcamp - First Cloud AI Journey**, through which I improved my skills in AWS cloud architecture, AI and machine learning, system design, reporting, and professional communication.
+- **Cloud architecture.** I compared Amazon EC2, Amazon RDS, Amazon S3, and AWS Lambda against the application's needs. I learned to explain service choices in terms of access, operating cost, and maintenance.
+- **Application development.** I worked on importing listings into PostgreSQL, classifying them with an AI Worker, exposing them through FastAPI, and displaying them by product category in Macket.
+- **Troubleshooting.** During an integration check, new records stayed pending because ingestion did not trigger the AI Worker. I learned to check the handoff between services and trace a single record through the system.
+- **Technical communication.** The weekly worklog and workshop helped me document decisions, explain how to reproduce the setup, and record what each check actually verified.
 
-In terms of work ethic, I always strived to complete tasks well, complied with workplace regulations, and actively engaged with colleagues to improve work efficiency.
+### What I want to improve
 
-To objectively reflect on my internship period, I would like to evaluate myself based on the following criteria:
+1. **Test the complete flow earlier.** As soon as two stages are connected, I want to trace one sample listing from ingestion through processing to the storefront. I also want to check what happens when processing fails or a record arrives twice.
+2. **Make failures easier to investigate.** I want to use a shared record identifier in the logs and define a clear way to spot listings that have stayed pending too long.
+3. **Explain decisions with evidence.** When presenting a design, I want to state the requirement, the trade-off I accepted, and the result I can demonstrate.
 
-| No. | Criteria                            | Description                                                                                      | Good | Fair | Average |
-| --- | ----------------------------------- | ------------------------------------------------------------------------------------------------ | ---- | ---- | ------- |
-| 1   | **Professional knowledge & skills** | Understanding of the field, applying knowledge in practice, proficiency with tools, work quality | ✅    | ☐    | ☐       |
-| 2   | **Ability to learn**                | Ability to absorb new knowledge and learn quickly                                                | ☐    | ✅    | ☐       |
-| 3   | **Proactiveness**                   | Taking initiative, seeking out tasks without waiting for instructions                            | ✅    | ☐    | ☐       |
-| 4   | **Sense of responsibility**         | Completing tasks on time and ensuring quality                                                    | ✅    | ☐    | ☐       |
-| 5   | **Discipline**                      | Adhering to schedules, rules, and work processes                                                 | ☐    | ☐    | ✅       |
-| 6   | **Progressive mindset**             | Willingness to receive feedback and improve oneself                                              | ☐    | ✅    | ☐       |
-| 7   | **Communication**                   | Presenting ideas and reporting work clearly                                                      | ☐    | ✅    | ☐       |
-| 8   | **Teamwork**                        | Working effectively with colleagues and participating in teams                                   | ✅    | ☐    | ☐       |
-| 9   | **Professional conduct**            | Respecting colleagues, partners, and the work environment                                        | ✅    | ☐    | ☐       |
-| 10  | **Problem-solving skills**          | Identifying problems, proposing solutions, and showing creativity                                | ☐    | ✅    | ☐       |
-| 11  | **Contribution to project/team**    | Work effectiveness, innovative ideas, recognition from the team                                  | ✅    | ☐    | ☐       |
-| 12  | **Overall**                         | General evaluation of the entire internship period                                               | ✅    | ☐    | ☐       |
+My next goal is to make a working integration easier for another person to run, verify, and troubleshoot.
 
-### Needs Improvement
-
-* Strengthen discipline and strictly comply with the rules and regulations of the company or any organization  
-* Improve problem-solving thinking  
-* Enhance communication skills in both daily interactions and professional contexts, including handling situations effectively
+[Weekly worklog](../1-worklog/) · [Macket workshop](../5-workshop/)
