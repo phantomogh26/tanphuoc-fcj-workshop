@@ -1,32 +1,20 @@
 ---
-title : "Clean up"
-date : 2024-01-01
-weight : 6
-chapter : false
-pre : " <b> 5.6. </b> "
+title: "Deployment checks and cost estimate"
+weight: 6
+chapter: false
+pre: " <b> 5.6. </b> "
 ---
-Congratulations on completing this workshop! 
-In this workshop, you learned architecture patterns for accessing Amazon S3 without using the Public Internet. 
-+ By creating a gateway endpoint, you enabled direct communication between EC2 resources and Amazon S3, without traversing an Internet Gateway. 
-+ By creating an interface endpoint you extended S3 connectivity to resources running in your on-premises data center via AWS Site-to-Site VPN or Direct Connect. 
 
-#### clean up
-1. Navigate to Hosted Zones on the left side of Route 53 console. Click the name of *s3.us-east-1.amazonaws.com* zone. Click Delete and confirm deletion by typing delete. 
+### Deployment checks
 
-![hosted zone](/images/5-Workshop/5.6-Cleanup/delete-zone.png)
+Open the site over HTTPS and check `/api/health`. Start one bounded collection run and trace the sample through RDS, the AI results, the S3 image, and the storefront.
 
-2. Disassociate the Route 53 Resolver Rule - myS3Rule from "VPC Onprem" and Delete it. 
+<!-- IMAGE 08: Sample listing on the storefront or its observed status. -->
 
-![hosted zone](/images/5-Workshop/5.6-Cleanup/vpc.png)
+### Cost estimate
 
-4. Open the CloudFormation console  and delete the two CloudFormation Stacks that you created for this lab:
-+ PLOnpremSetup
-+ PLCloudSetup
+The Proposal estimates **USD 46.65–82.65 per month** for the reference configuration. Track Apify and OpenAI API costs separately when running the lab. [See the Proposal estimate](../../2-proposal/#6-budget-estimate)
 
-![delete stack](/images/5-Workshop/5.6-Cleanup/delete-stack.png)
+The AWS Cost Explorer table for **1–30 November 2026** showed **USD 25.80** when captured on **28 November 2026**. The largest line items were **RDS** (USD 13.68) and **EC2 Instances** (USD 5.69). The figures reflect the report's applied filters.
 
-5. Delete S3 buckets
-+ Open S3 console
-+ Choose the bucket we created for the lab, click and confirm empty. Click delete and confirm delete.
-
-![delete s3](/images/5-Workshop/5.6-Cleanup/delete-s3.png)
+![AWS cost table and November 2026 date range](/images/5-Workshop/macket-cost-explorer-nov-2026.png)
