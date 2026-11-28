@@ -1,59 +1,32 @@
 ---
-title: "Worklog Tuần 7"
-date: 2024-01-01
-weight: 1
+title: "Nhật ký công việc tuần 7"
+date: 2026-10-26
+weight: 7
 chapter: false
 pre: " <b> 1.7. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+**Thời gian:** 26/10/2026 – 01/11/2026
 
-### Mục tiêu tuần 7:
+### Trọng tâm học tập
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Phân tích tình huống bảo hiểm theo các nhu cầu mạng hybrid, điện toán, lưu trữ, dữ liệu và vận hành.
+* So sánh kết nối và quản lý container giữa AWS với hạ tầng tại chỗ.
+* Xem xét vị trí của RDS, Storage Gateway và Systems Manager trong thiết kế đề xuất.
+* Cân nhắc độ tin cậy và công sức vận hành khi đánh giá mô hình hybrid.
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+### Hoạt động học tập trong tuần
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+| --- | --- | --- | --- | --- |
+| 1 | Phân tích tình huống workload container hybrid<br>Trong buổi học, tôi đã xem xét workload chạy tại chỗ và trên AWS; phân tích yêu cầu mạng, điện toán, cơ sở dữ liệu, lưu trữ và vận hành; xác định cân nhắc về độ tin cậy và hiệu quả vận hành. | 26/10/2026 | 26/10/2026 | Customer #3: Use Case and Requirements<br>Customer #3: Requirements Breakdown<br>Course Module 3 |
+| 2 | Tìm hiểu mạng và kết nối hybrid<br>Trong buổi học, tôi đã xem xét kết nối giữa hạ tầng tại chỗ và AWS; tìm hiểu Direct Connect và mạng hybrid; cân nhắc NAT Gateway cho kết nối workload có kiểm soát, đối chiếu các lựa chọn với yêu cầu và ràng buộc vận hành. | 27/10/2026 | 27/10/2026 | Hybrid Networking and Connectivity Services<br>Hybrid Networking and Connectivity<br>Running Containers on AWS and NAT Gateways |
+| 3 | Ôn tập workload container với Amazon ECS<br>Trong buổi học, tôi đã tìm hiểu Amazon ECS và ECS Anywhere để quản lý container trên AWS và môi trường bên ngoài; so sánh triển khai hoàn toàn trên đám mây với hybrid và các đánh đổi vận hành. | 28/10/2026 | 28/10/2026 | Running Containers on AWS<br>Amazon ECS<br>Amazon ECS Anywhere |
+| 4 | Ôn tập dịch vụ cơ sở dữ liệu, lưu trữ và quản lý hệ thống<br>Trong buổi học, tôi đã tìm hiểu RDS, đánh giá Storage Gateway cho lưu trữ dữ liệu hybrid và xem xét Systems Manager để quản lý tài nguyên AWS, bên ngoài; đối chiếu lựa chọn với yêu cầu khách hàng. | 29/10/2026 | 29/10/2026 | Amazon Relational Database Service<br>Amazon RDS Exploration<br>Where Should Our Customer Store Their Data? |
+| 5 | Ôn tập giải pháp hybrid và tối ưu vận hành<br>Trong buổi học, tôi đã theo dõi mối liên hệ mạng, container, cơ sở dữ liệu, lưu trữ và quản lý trong thiết kế; học khuyến nghị tuần 3 về độ tin cậy, hiệu quả vận hành, tổng quan giải pháp, lựa chọn dịch vụ và bài đánh giá. | 30/10/2026 | 30/10/2026 | Hybrid Solutions on AWS<br>Customer #3: Solution Overview<br>Architecture Optimizations for Week 3 |
 
+### Kết quả và kiến thức thu nhận
 
-### Kết quả đạt được tuần 7:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Đã xác định nhu cầu mạng, điện toán, lưu trữ, cơ sở dữ liệu và vận hành của workload hybrid.
+* Mô tả được cách Direct Connect, ECS và ECS Anywhere tham gia kiến trúc container hybrid.
+* Đã xem xét cách RDS, Storage Gateway và Systems Manager hỗ trợ thiết kế.
+* Nhận diện được độ tin cậy và công sức vận hành là yếu tố khi chọn mô hình hybrid.

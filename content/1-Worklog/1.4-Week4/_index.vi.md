@@ -1,59 +1,32 @@
 ---
-title: "Worklog Tuần 4"
-date: 2024-01-01
-weight: 1
+title: "Nhật ký công việc tuần 4"
+date: 2026-10-05
+weight: 4
 chapter: false
 pre: " <b> 1.4. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+**Thời gian:** 05/10/2026 – 11/10/2026
 
-### Mục tiêu tuần 4:
+### Trọng tâm học tập
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Ôn cách AWS tính phí và các công cụ ước tính, theo dõi chi tiêu.
+* Tìm hiểu mức độ sẵn sàng di chuyển, 7 Rs và công cụ chuyển ứng dụng, dữ liệu.
+* Dùng sáu trụ cột Well-Architected để xem xét thiết kế.
+* Hệ thống hóa các nội dung chính trong 13 module Cloud Practitioner Essentials.
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+### Hoạt động học tập trong tuần
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+| --- | --- | --- | --- | --- |
+| 1 | Module 11: Định giá và hỗ trợ<br>Trong buổi học, tôi đã ôn tập định giá theo mức sử dụng và yếu tố chi phí; tìm hiểu Pricing Calculator, Cost Explorer, Budgets, các lựa chọn AWS Support và hình thức hướng dẫn khách hàng. | 05/10/2026 | 05/10/2026 | Coursera - Module 11 |
+| 2 | Module 12: Di chuyển lên AWS - Lập kế hoạch<br>Trong buổi học, tôi đã tìm hiểu động lực kinh doanh, kỹ thuật khi di chuyển; xem xét AWS CAF và mức độ sẵn sàng; tìm hiểu bảy chiến lược di chuyển (7 Rs). | 06/10/2026 | 06/10/2026 | Coursera - Module 12 |
+| 3 | Module 12: Di chuyển lên AWS - Công cụ<br>Trong buổi học, tôi đã xem xét công cụ di chuyển ứng dụng, cơ sở dữ liệu và dữ liệu; so sánh Migration Hub, Application Migration Service, Database Migration Service, DataSync và Snow Family. | 07/10/2026 | 07/10/2026 | Coursera - Module 12 |
+| 4 | Module 13: Giải pháp Well-Architected<br>Trong buổi học, tôi đã tìm hiểu sáu trụ cột; liên hệ vận hành xuất sắc, bảo mật, độ tin cậy và hiệu quả hiệu năng với quyết định kiến trúc; xem xét tối ưu chi phí và tính bền vững. | 08/10/2026 | 08/10/2026 | Coursera - Module 13 |
+| 5 | Ôn tập toàn khóa và củng cố kiến thức<br>Trong buổi học, tôi đã ôn tập cả 13 module; so sánh EC2 với Lambda, S3 với EBS, RDS với DynamoDB; tổng kết nội dung học và xác định chủ đề tiếp theo. | 09/10/2026 | 09/10/2026 | Ôn tập toàn khóa |
 
+### Kết quả và kiến thức thu nhận
 
-### Kết quả đạt được tuần 4:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Nhận diện được các công cụ quản lý chi phí AWS và mô tả các nguồn hỗ trợ.
+* Tóm tắt được AWS CAF, 7 Rs và mục đích của các dịch vụ di chuyển đã học.
+* Vận dụng được sáu trụ cột Well-Architected để xem xét các đánh đổi kiến trúc.
+* Đã ôn tập nội dung của cả 13 module AWS Cloud Practitioner Essentials.

@@ -1,57 +1,35 @@
 ---
 title: "Week 11 Worklog"
-date: 2024-01-01
-weight: 2
+date: 2026-11-23
+weight: 11
 chapter: false
 pre: " <b> 1.11. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+**Period:** 23/11/2026 – 29/11/2026
 
-### Week 11 Objectives:
+### Learning Priorities
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Design a classification flow that separates relevant electronics offers from commercial advertising and other posts.
+* Process scraped records through an AI Worker and track each record through defined states.
+* Expose collected listings through FastAPI and support browsing by product.
+* Build a marketplace-style Macket interface organized around electronics categories and MacBook models.
+* Check how collection, processing, persistence, and presentation work together.
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+### Learning Activities Completed
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| 1 | Define post classification rules<br>Outlined the AI processing stages and reviewed sample Facebook posts to distinguish relevant listings, commercial promotions, and signals of individual sellers. | 23/11/2026 | 23/11/2026 | — |
+| 2 | Build the AI Worker<br>Set up the post-processing worker and its classification states; revisited vector embedding integration and how it could help match similar products. | 24/11/2026 | 24/11/2026 | [PostgreSQL](https://www.postgresql.org/docs/) |
+| 3 | Expose listings through backend APIs<br>Added FastAPI routes for retrieving scraped posts and browsing by product, connected PostgreSQL queries, and reviewed the S3 media flow. | 25/11/2026 | 25/11/2026 | [FastAPI Documentation](https://fastapi.tiangolo.com/) |
+| 4 | Develop the Macket storefront<br>Built a marketplace-style frontend, grouped listings into electronics categories and MacBook models, and connected the interface to backend APIs. | 26/11/2026 | 26/11/2026 | — |
+| 5 | Test the integrated application flow<br>Tested Apify, ingestion, PostgreSQL on RDS, the AI Worker, and the web app together; logs showed that new records stayed pending because ingestion did not automatically start the worker. | 27/11/2026 | 27/11/2026 | [AWS Lambda](https://docs.aws.amazon.com/lambda/) |
 
+### Key Takeaways
 
-### Week 11 Achievements:
-
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Set up the AI-based workflow for categorizing collected posts.
+* Defined signals for relevant electronics listings and commercial sellers.
+* Connected the backend APIs to Facebook data stored in PostgreSQL.
+* Created the marketplace browsing interface with product-based categories.
+* Verified the manual collection and ingestion path across the application components.
+* Found an automation gap: ingestion did not trigger the AI Worker, leaving new records pending.

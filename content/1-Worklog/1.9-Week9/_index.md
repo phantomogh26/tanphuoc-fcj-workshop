@@ -1,57 +1,38 @@
 ---
 title: "Week 9 Worklog"
-date: 2024-01-01
-weight: 1
+date: 2026-11-09
+weight: 9
 chapter: false
 pre: " <b> 1.9. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+**Period:** 09/11/2026 – 15/11/2026
 
-### Week 9 Objectives:
+### Learning Priorities
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Set the scope for the Macket project, a service for finding second-hand electronics listings collected from Facebook.
+* Translate product needs into an AWS design that considers growth and infrastructure cost.
+* Prepare the core network, application host, database, and media storage services.
+* Bring up the FastAPI environment and check communication among cloud components.
+* Make the application reachable through its domain using HTTPS.
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+### Learning Activities Completed
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| 1 | Scope the Macket project<br>Mapped the main product components and outlined how Facebook listings would be gathered and processed. | 09/11/2026 | 09/11/2026 | — |
+| 2 | Plan the AWS foundation<br>Compared service options for the proposed cloud design, including EC2, RDS, S3, and Lambda, then reviewed infrastructure costs. | 10/11/2026 | 10/11/2026 | [AWS Pricing Calculator](https://calculator.aws/) |
+| 3 | Set up the VPC and application host<br>Created subnets, route tables, and Security Groups, launched Ubuntu on EC2, and enabled SSH administration. | 11/11/2026 | 11/11/2026 | [Amazon VPC](https://docs.aws.amazon.com/vpc/) |
+| 4 | Connect the database tier<br>Provisioned PostgreSQL on RDS, limited database access, and established encrypted communication between EC2 and RDS. | 12/11/2026 | 12/11/2026 | [Amazon RDS](https://docs.aws.amazon.com/rds/) |
+| 5 | Bootstrap the FastAPI service<br>Set up SQLAlchemy and PostgreSQL drivers, added health checks, and troubleshot database integration and embedding test failures. | 13/11/2026 | 13/11/2026 | [FastAPI Documentation](https://fastapi.tiangolo.com/) |
+| 6 | Prepare media storage and web serving<br>Configured S3 for media, placed Nginx in front of the backend, and registered the application as a systemd service. | 14/11/2026 | 14/11/2026 | [Amazon S3](https://docs.aws.amazon.com/s3/) |
+| 7 | Enable secure domain access<br>Pointed macket.io.vn to the server and issued an HTTPS certificate through Certbot. | 14/11/2026 | 14/11/2026 | [Certbot](https://certbot.eff.org/) |
 
+### Key Takeaways
 
-### Week 9 Achievements:
-
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Defined the initial product scope and AWS architecture for Macket.
+* Put the baseline network, compute, database, and storage resources in place.
+* Configured EC2 and verified its connection to PostgreSQL on RDS.
+* Started the FastAPI backend and confirmed the application and database health checks.
+* Fixed early database integration problems and tested vector embedding storage.
+* Set up the domain, Nginx reverse proxy, and HTTPS access.
+* Made the initial Macket interface reachable at macket.io.vn, providing a cloud base for continued development.

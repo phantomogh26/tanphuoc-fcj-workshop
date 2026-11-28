@@ -1,57 +1,33 @@
 ---
 title: "Week 8 Worklog"
-date: 2024-01-01
-weight: 1
+date: 2026-11-02
+weight: 8
 chapter: false
 pre: " <b> 1.8. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+**Period:** 02/11/2026 – 08/11/2026
 
-### Week 8 Objectives:
+### Learning Priorities
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Identify the governance challenges in the startup multi-account scenario.
+* Study how Organizations, OUs, and IAM roles structure accounts and delegated access.
+* Review Identity Center, trust policies, and least-privilege permissions for workforce and cross-account access.
+* Consider logging, account setup, and ongoing maintenance as parts of consistent governance.
+* Apply the course capstone to consolidate the architecture and governance decisions.
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+### Learning Activities Completed
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| 1 | Analyze the Account Governance Use Case<br>I reviewed the startup scenario; broke down account separation, access control, logging, and standards; studied why a multi-account strategy can suit a growing organization and workload. | 02/11/2026 | 02/11/2026 | Customer #4: Use Case and Requirements<br>Customer #4: Requirements Breakdown<br>Why Multi-Account Strategies? |
+| 2 | Study IAM Roles and Cross-Account Access<br>I reviewed IAM roles, trust relationships, and permissions for cross-account role assumption; traced how a principal assumes a role when trust and permission policies allow it; considered least privilege and access risks. | 03/11/2026 | 03/11/2026 | IAM Roles - The AWS Authentication Core Mechanism<br>IAM Roles, Trust Relationships, and Permissions |
+| 3 | Organize Accounts with AWS Organizations and OUs<br>I studied Organizations and consolidated account management; learned how OUs group accounts and how account movement affects governance; explored IAM Identity Center for workforce access. | 04/11/2026 | 04/11/2026 | Organizing Your Accounts Together Using OUs<br>AWS Organizations<br>Moving from One Account to Another |
+| 4 | Review Logging and Automated Account Provisioning<br>I compared logging services and studied CloudTrail account and API event records; reviewed centralized logging, automated account provisioning, ongoing maintenance, and consistent account setup. | 05/11/2026 | 05/11/2026 | Choosing Services for Logging<br>AWS CloudTrail<br>Logging Services |
+| 5 | Review Multi-Account Best Practices and Course Capstone<br>I summarized Organizations, IAM roles, Identity Center, and logging; reviewed the capstone and final assessment; considered how account separation, access policies, and centralized logs support a growing SaaS project. | 06/11/2026 | 06/11/2026 | Multi-Account Best Practices<br>Capstone Project<br>Final Assessment |
 
+### Key Takeaways
 
-### Week 8 Achievements:
-
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Can explain how Organizations and OUs support multi-account structures.
+* Can describe the role of IAM roles, trust relationships, and permissions in cross-account access.
+* Reviewed Identity Center, CloudTrail, centralized logging, and account setup practices.
+* Related multi-account governance practices to the needs of a growing SaaS application.

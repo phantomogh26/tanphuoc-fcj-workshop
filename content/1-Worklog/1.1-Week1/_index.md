@@ -1,57 +1,32 @@
 ---
 title: "Week 1 Worklog"
-date: 2024-01-01
+date: 2026-09-14
 weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+**Period:** 14/09/2026 – 20/09/2026
 
-### Week 1 Objectives:
+### Learning Priorities
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Build a clear picture of cloud delivery, its advantages, and the main service models.
+* Clarify how cloud security duties are shared and why AWS global infrastructure matters.
+* Compare the main ways to run workloads, from virtual machines to serverless and containers.
+* Connect Regions, Availability Zones, edge locations, and CloudFormation to resilient, repeatable solutions.
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+### Learning Activities Completed
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| 1 | Module 1: Introduction to the Cloud<br>I defined cloud computing and on-demand delivery; reviewed cloud characteristics, deployment and service models; summarized agility, elasticity, scalability, and pay-as-you-go pricing. | 14/09/2026 | 14/09/2026 | Coursera - Module 1 |
+| 2 | Module 2: Compute in the Cloud - EC2 Fundamentals<br>I studied compute resources, EC2 instances and families, AMIs, provisioning, pricing options, and compute cost factors. | 15/09/2026 | 15/09/2026 | Coursera - Module 2 |
+| 3 | Module 2: Compute in the Cloud - Scaling and Integration<br>I learned how Elastic Load Balancing distributes traffic, how Auto Scaling adjusts capacity, and how messaging and queues decouple components. | 16/09/2026 | 16/09/2026 | Coursera - Module 2 |
+| 4 | Module 3: Exploring Compute Services<br>I compared EC2 with AWS Lambda, introduced Amazon ECS and EKS, and reviewed Elastic Beanstalk and use cases for each compute option. | 17/09/2026 | 17/09/2026 | Coursera - Module 3 |
+| 5 | Module 4: Going Global<br>I studied Regions, Availability Zones, and edge locations; related global infrastructure to availability, fault tolerance, and low latency; reviewed CloudFormation for Infrastructure as Code. | 18/09/2026 | 18/09/2026 | Coursera - Module 4 |
 
+### Key Takeaways
 
-### Week 1 Achievements:
-
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Can explain the cloud model, its benefits, and common service and deployment choices.
+* Can describe shared security responsibilities and the contribution of AWS global infrastructure.
+* Can distinguish EC2, Lambda, container services, and Elastic Beanstalk at a conceptual level.
+* Can explain how load balancing, Auto Scaling, and CloudFormation support cloud solutions.

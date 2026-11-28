@@ -1,59 +1,35 @@
 ---
-title: "Worklog Tuần 10"
-date: 2024-01-01
-weight: 2
+title: "Nhật ký công việc tuần 10"
+date: 2026-11-16
+weight: 10
 chapter: false
 pre: " <b> 1.10. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+**Thời gian:** 16/11/2026 – 22/11/2026
 
-### Mục tiêu tuần 10:
+### Trọng tâm học tập
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* So sánh các cách thu thập bài đăng trong nhóm Facebook để chọn phương án phù hợp.
+* Xây dựng pipeline tự động lấy tin rao đồ điện tử đã qua sử dụng.
+* Kiểm soát chi phí và lọc bớt nội dung thương mại không phù hợp.
+* Đưa dữ liệu đã chuẩn hóa vào PostgreSQL theo quy trình có thể lặp lại.
+* Chuẩn bị đóng gói collector bằng container và cho chạy định kỳ.
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+### Hoạt động học tập trong tuần
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+| --- | --- | --- | --- | --- |
+| 1 | Thử nghiệm crawler Facebook mã nguồn mở<br>Chạy thử crawler từ các thư viện công khai, tìm nguyên nhân lỗi cài dependency và phân tích JSON, rồi khảo sát lựa chọn khác. | 16/11/2026 | 16/11/2026 | [GitHub](https://github.com/) |
+| 2 | Đánh giá Actor thu thập nhóm Facebook trên Apify<br>Chạy thử Actor đầu tiên và đánh giá mức phí cùng tỷ lệ lớn bài đăng đến từ người bán thương mại. | 17/11/2026 | 17/11/2026 | [Apify Store](https://apify.com/store) |
+| 3 | Điều chỉnh cấu hình thu thập<br>Chuyển sang Actor có chi phí thấp hơn, chọn các nhóm hoạt động tích cực, tinh chỉnh cách sắp xếp, độ mới của bài, tham số thu thập và quy tắc loại người bán. | 18/11/2026 | 18/11/2026 | [Apify Documentation](https://docs.apify.com/) |
+| 4 | Xây dựng mô-đun nhập dữ liệu bằng Python<br>Bổ sung khởi chạy tác vụ và lấy dataset, chuẩn hóa bài đăng cùng trường tác giả, ảnh, metadata; triển khai loại trùng và ghi dữ liệu vào database. | 19/11/2026 | 19/11/2026 | [Apify API](https://docs.apify.com/api/v2) |
+| 5 | Chuẩn bị container và lịch chạy<br>Thiết lập Docker cho môi trường phát triển và chuẩn bị luồng chạy AWS Lambda với mục tiêu thu thập mỗi 10 phút; rà soát log và xử lý lỗi. | 20/11/2026 | 20/11/2026 | [Docker](https://docs.docker.com/), [AWS Lambda](https://docs.aws.amazon.com/lambda/) |
 
+### Kết quả và kiến thức thu nhận
 
-### Kết quả đạt được tuần 10:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Đã đối chiếu nhiều cách lấy dữ liệu Facebook và ghi nhận hạn chế của crawler mã nguồn mở ban đầu.
+* Chọn dịch vụ scraping bên ngoài phù hợp hơn về độ ổn định và ngân sách.
+* Giảm mức phí scraping ước tính từ khoảng 5 USD còn 0,20 USD trên 1.000 bài khi đổi Apify Actor.
+* Tổng hợp các nhóm Facebook hoạt động tích cực, liên quan đến đồ điện tử cũ.
+* Xây dựng collector, luồng nhập dữ liệu, kiểm tra trùng lặp và bộ lọc người bán thương mại.
+* Chuẩn bị pipeline để đóng gói container và chạy theo lịch.

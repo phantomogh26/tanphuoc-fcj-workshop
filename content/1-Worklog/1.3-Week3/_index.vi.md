@@ -1,59 +1,32 @@
 ---
-title: "Worklog Tuần 3"
-date: 2024-01-01
-weight: 1
+title: "Nhật ký công việc tuần 3"
+date: 2026-09-28
+weight: 3
 chapter: false
 pre: " <b> 1.3. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+**Thời gian:** 28/09/2026 – 04/10/2026
 
-### Mục tiêu tuần 3:
+### Trọng tâm học tập
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Làm quen với các ví dụ ứng dụng AI, machine learning, generative AI và phân tích dữ liệu trên AWS.
+* Ôn tập bảo vệ tài khoản qua IAM, quyền tối thiểu và xác thực đa yếu tố.
+* Hiểu mã hóa và quản lý khóa trong hoạt động bảo vệ dữ liệu.
+* Phân định vai trò của dịch vụ giám sát, kiểm toán, theo dõi cấu hình và quản trị nhiều tài khoản.
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+### Hoạt động học tập trong tuần
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+| --- | --- | --- | --- | --- |
+| 1 | Module 8: AI/ML và phân tích dữ liệu<br>Trong buổi học, tôi đã phân biệt AI, Machine Learning, Deep Learning và Generative AI; xem xét các trường hợp sử dụng nhập môn trên AWS và cách thu thập, lưu trữ, xử lý, phân tích dữ liệu hỗ trợ khối lượng công việc dựa trên dữ liệu. | 28/09/2026 | 28/09/2026 | Coursera - Module 8 |
+| 2 | Module 9: Bảo mật - Trách nhiệm chung và IAM<br>Trong buổi học, tôi đã ôn tập Mô hình Trách nhiệm Chung; tìm hiểu IAM user, group, role, policy; hiểu nguyên tắc quyền tối thiểu, xác thực, phân quyền và MFA. | 29/09/2026 | 29/09/2026 | Coursera - Module 9 |
+| 3 | Module 9: Bảo mật - Bảo vệ dữ liệu<br>Trong buổi học, tôi đã ôn tập mã hóa khi lưu trữ và khi truyền; tìm hiểu AWS KMS trong quản lý khóa mã hóa và các biện pháp bảo mật tài khoản, workload, dữ liệu. | 30/09/2026 | 30/09/2026 | Coursera - Module 9 |
+| 4 | Module 10: Giám sát, tuân thủ và quản trị - Giám sát<br>Trong buổi học, tôi đã tìm hiểu metric, log, dashboard, alarm của CloudWatch; hiểu sự kiện CloudTrail và phân biệt giám sát vận hành với kiểm toán hoạt động API. | 01/10/2026 | 01/10/2026 | Coursera - Module 10 |
+| 5 | Module 10: Giám sát, tuân thủ và quản trị - Quản trị<br>Trong buổi học, tôi đã xem xét AWS Config, Organizations, AWS Health và Trusted Advisor về theo dõi cấu hình, quản trị nhiều tài khoản, thông tin vận hành và hướng dẫn thực hành tốt. | 02/10/2026 | 02/10/2026 | Coursera - Module 10 |
 
+### Kết quả và kiến thức thu nhận
 
-### Kết quả đạt được tuần 3:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Nhận diện được các ứng dụng nhập môn của AI/ML và phân tích dữ liệu trên AWS.
+* Giải thích được cách Mô hình Trách nhiệm Chung và IAM định hướng quyền truy cập tài nguyên.
+* Mô tả được vai trò của mã hóa và KMS trong bảo vệ dữ liệu đám mây.
+* Phân biệt được chức năng của CloudWatch, CloudTrail, AWS Config, Organizations, AWS Health và Trusted Advisor.

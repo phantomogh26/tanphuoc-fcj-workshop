@@ -1,57 +1,35 @@
 ---
 title: "Week 12 Worklog"
-date: 2024-01-01
-weight: 2
+date: 2026-11-30
+weight: 12
 chapter: false
 pre: " <b> 1.12. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+**Period:** 30/11/2026 – 06/12/2026
 
-### Week 12 Objectives:
+### Learning Priorities
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Review the deployed Macket services and confirm how EC2, RDS PostgreSQL, and S3 connect.
+* Improve private network access between the application host and S3.
+* Inspect operating logs, ingestion outcomes, integration gaps, and cost-reduction opportunities.
+* Bring the architecture diagram in line with the deployed environment.
+* Capture the implementation status and prepare the closing internship report.
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+### Learning Activities Completed
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| 1 | Check deployed resources and access controls<br>Verified connectivity among EC2, PostgreSQL on RDS, and S3, then reviewed Security Group rules and resource permissions. | 30/11/2026 | 30/11/2026 | [Amazon VPC](https://docs.aws.amazon.com/vpc/) |
+| 2 | Route S3 traffic through a VPC Gateway Endpoint<br>Configured an S3 Gateway VPC Endpoint for EC2-to-S3 access, checked the related route tables, and traced the network path for S3 requests. | 01/12/2026 | 01/12/2026 | [Gateway Endpoints](https://docs.aws.amazon.com/vpc/latest/privatelink/gateway-endpoints.html) |
+| 3 | Review application health and operating cost<br>Checked application logs and ingestion results, revisited the open AI Worker issue, and considered cost, reliability, and automation improvements. | 02/12/2026 | 02/12/2026 | [AWS Pricing Calculator](https://calculator.aws/) |
+| 4 | Update the cloud architecture diagram<br>Revised the diagram to show deployed services, subnet layout, and connections among the components. | 03/12/2026 | 03/12/2026 | — |
+| 5 | Summarize implementation and prepare handover documentation<br>Recorded project outcomes, technical limitations, and next improvements, then prepared the final internship report. | 04/12/2026 | 05/12/2026 | — |
 
+### Key Takeaways
 
-### Week 12 Achievements:
-
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Reviewed the running state of Macket and its AWS environment.
+* Set up an S3 Gateway VPC Endpoint for private access from VPC resources.
+* Rechecked network rules, resource permissions, and infrastructure spending.
+* Recorded outstanding integration concerns and potential ways to address them.
+* Updated the architecture diagram to match the deployed setup.
+* Summarized project work and prepared the final technical documentation.

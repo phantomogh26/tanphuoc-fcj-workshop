@@ -1,57 +1,32 @@
 ---
 title: "Week 7 Worklog"
-date: 2024-01-01
-weight: 1
+date: 2026-10-26
+weight: 7
 chapter: false
 pre: " <b> 1.7. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+**Period:** 26/10/2026 – 01/11/2026
 
-### Week 7 Objectives:
+### Learning Priorities
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Break down the insurance scenario into hybrid networking, compute, storage, data, and operations needs.
+* Compare connectivity and container-management options across AWS and on-premises environments.
+* Review how RDS, Storage Gateway, and Systems Manager fit into the proposed design.
+* Consider reliability and operating effort when evaluating hybrid deployment.
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+### Learning Activities Completed
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| 1 | Analyze the Hybrid Container Workload Use Case<br>I reviewed workloads spanning on-premises infrastructure and AWS; broke down networking, compute, database, storage, and operations requirements; identified reliability and operational efficiency considerations. | 26/10/2026 | 26/10/2026 | Customer #3: Use Case and Requirements<br>Customer #3: Requirements Breakdown<br>Course Module 3 |
+| 2 | Study Hybrid Networking and Connectivity<br>I reviewed on-premises-to-AWS connectivity; studied Direct Connect and hybrid networking; considered NAT Gateway for controlled workload connectivity and compared options against requirements and operational constraints. | 27/10/2026 | 27/10/2026 | Hybrid Networking and Connectivity Services<br>Hybrid Networking and Connectivity<br>Running Containers on AWS and NAT Gateways |
+| 3 | Review Container Workloads with Amazon ECS<br>I studied Amazon ECS and ECS Anywhere for container management in AWS and external environments; compared fully cloud-based and hybrid deployments and their operational trade-offs. | 28/10/2026 | 28/10/2026 | Running Containers on AWS<br>Amazon ECS<br>Amazon ECS Anywhere |
+| 4 | Review Database, Storage, and Systems Management Services<br>I studied RDS, evaluated Storage Gateway for hybrid data placement, and reviewed Systems Manager for managing AWS and external resources; compared choices against customer requirements. | 29/10/2026 | 29/10/2026 | Amazon Relational Database Service<br>Amazon RDS Exploration<br>Where Should Our Customer Store Their Data? |
+| 5 | Review the Hybrid Solution and Operational Optimizations<br>I traced networking, containers, database, storage, and management in the proposed design; studied Week 3 reliability and operational efficiency recommendations, solution overview, service selection, and assessment. | 30/10/2026 | 30/10/2026 | Hybrid Solutions on AWS<br>Customer #3: Solution Overview<br>Architecture Optimizations for Week 3 |
 
+### Key Takeaways
 
-### Week 7 Achievements:
-
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Identified networking, compute, storage, database, and operating needs in a hybrid workload.
+* Can describe how Direct Connect, ECS, and ECS Anywhere contribute to hybrid container designs.
+* Reviewed how RDS, Storage Gateway, and Systems Manager support the proposed architecture.
+* Recognized reliability and operational effort as factors in choosing a hybrid model.

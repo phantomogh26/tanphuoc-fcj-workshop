@@ -1,59 +1,33 @@
 ---
-title: "Worklog Tuần 8"
-date: 2024-01-01
-weight: 1
+title: "Nhật ký công việc tuần 8"
+date: 2026-11-02
+weight: 8
 chapter: false
 pre: " <b> 1.8. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+**Thời gian:** 02/11/2026 – 08/11/2026
 
-### Mục tiêu tuần 8:
+### Trọng tâm học tập
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Nhận diện thách thức quản trị trong tình huống nhiều tài khoản của startup.
+* Tìm hiểu cách Organizations, OU và IAM role tổ chức tài khoản, phân quyền truy cập.
+* Ôn Identity Center, trust policy và quyền tối thiểu cho nhân sự cũng như truy cập liên tài khoản.
+* Xem ghi log, thiết lập tài khoản và bảo trì định kỳ là các phần của quản trị nhất quán.
+* Vận dụng bài capstone để tổng hợp quyết định kiến trúc và quản trị.
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+### Hoạt động học tập trong tuần
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+| --- | --- | --- | --- | --- |
+| 1 | Phân tích tình huống quản trị tài khoản<br>Trong buổi học, tôi đã xem xét tình huống startup; phân tích yêu cầu tách tài khoản, kiểm soát truy cập, ghi log và tiêu chuẩn nhất quán; tìm hiểu lý do chiến lược nhiều tài khoản phù hợp với tổ chức và workload đang phát triển. | 02/11/2026 | 02/11/2026 | Customer #4: Use Case and Requirements<br>Customer #4: Requirements Breakdown<br>Why Multi-Account Strategies? |
+| 2 | Tìm hiểu IAM role và truy cập giữa các tài khoản<br>Trong buổi học, tôi đã ôn tập IAM role, quan hệ tin cậy và quyền cần cho việc đảm nhận role liên tài khoản; theo dõi cách principal đảm nhận role khi policy cho phép; cân nhắc quyền tối thiểu và rủi ro truy cập. | 03/11/2026 | 03/11/2026 | IAM Roles - The AWS Authentication Core Mechanism<br>IAM Roles, Trust Relationships, and Permissions |
+| 3 | Tổ chức tài khoản với AWS Organizations và OU<br>Trong buổi học, tôi đã tìm hiểu Organizations và quản lý tập trung tài khoản; cách OU nhóm tài khoản và việc di chuyển tài khoản ảnh hưởng đến quản trị; khám phá IAM Identity Center để quản lý quyền truy cập nhân sự. | 04/11/2026 | 04/11/2026 | Organizing Your Accounts Together Using OUs<br>AWS Organizations<br>Moving from One Account to Another |
+| 4 | Ôn tập ghi log và cấp phát tài khoản tự động<br>Trong buổi học, tôi đã so sánh dịch vụ ghi log, tìm hiểu CloudTrail ghi nhận hoạt động tài khoản và sự kiện API; xem xét ghi log tập trung, tự động cấp phát, bảo trì thường xuyên và cấu hình tài khoản nhất quán. | 05/11/2026 | 05/11/2026 | Choosing Services for Logging<br>AWS CloudTrail<br>Logging Services |
+| 5 | Ôn tập thực hành tốt về nhiều tài khoản và bài tổng kết khóa học<br>Trong buổi học, tôi đã tổng kết mối liên hệ giữa Organizations, IAM role, Identity Center và ghi log; ôn tập capstone, bài đánh giá cuối khóa; cân nhắc cách tách tài khoản, policy truy cập và log tập trung hỗ trợ dự án SaaS khi phát triển. | 06/11/2026 | 06/11/2026 | Multi-Account Best Practices<br>Capstone Project<br>Final Assessment |
 
+### Kết quả và kiến thức thu nhận
 
-### Kết quả đạt được tuần 8:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Giải thích được cách Organizations và OU hỗ trợ cấu trúc nhiều tài khoản.
+* Mô tả được vai trò của IAM role, quan hệ tin cậy và quyền trong truy cập liên tài khoản.
+* Đã ôn Identity Center, CloudTrail, ghi log tập trung và thực hành thiết lập tài khoản.
+* Liên hệ được thực hành quản trị nhiều tài khoản với nhu cầu của ứng dụng SaaS đang phát triển.

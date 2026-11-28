@@ -1,59 +1,32 @@
 ---
-title: "Worklog Tuần 2"
-date: 2024-01-01
-weight: 1
+title: "Nhật ký công việc tuần 2"
+date: 2026-09-21
+weight: 2
 chapter: false
 pre: " <b> 1.2. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+**Thời gian:** 21/09/2026 – 27/09/2026
 
-### Mục tiêu tuần 2:
+### Trọng tâm học tập
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Nắm các thành phần chính của VPC và cách chúng phân đoạn, định tuyến lưu lượng mạng.
+* So sánh cơ chế kiểm soát và lựa chọn kết nối AWS để bảo vệ hoạt động giao tiếp.
+* Phân biệt lưu trữ đối tượng, khối và tệp qua các dịch vụ AWS trong khóa học.
+* Lựa chọn giữa cơ sở dữ liệu quan hệ và NoSQL theo nhu cầu workload.
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+### Hoạt động học tập trong tuần
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+| --- | --- | --- | --- | --- |
+| 1 | Module 5: Mạng - Nền tảng Amazon VPC<br>Trong buổi học, tôi đã định nghĩa VPC, CIDR block, subnet và cô lập mạng; tìm hiểu route table, Internet Gateway, NAT Gateway và subnet công khai, riêng tư. | 21/09/2026 | 21/09/2026 | Coursera - Module 5 |
+| 2 | Module 5: Mạng - Bảo mật và kết nối<br>Trong buổi học, tôi đã so sánh Security Group với Network ACL; xem xét các lựa chọn kết nối AWS và cách thiết kế mạng hỗ trợ giao tiếp ứng dụng an toàn, tin cậy. | 22/09/2026 | 22/09/2026 | Coursera - Module 5 |
+| 3 | Module 6: Lưu trữ - Lưu trữ đối tượng và khối<br>Trong buổi học, tôi đã so sánh hai mô hình lưu trữ; tìm hiểu bucket, object và trường hợp sử dụng của S3; tìm hiểu EBS volume và snapshot cho EC2. | 23/09/2026 | 23/09/2026 | Coursera - Module 6 |
+| 4 | Module 6: Lưu trữ - Lưu trữ tệp và vòng đời dữ liệu<br>Trong buổi học, tôi đã tìm hiểu EFS và FSx; xem xét storage class và quản lý vòng đời S3; tìm hiểu Storage Gateway và Snow Family cho tình huống hybrid và truyền dữ liệu. | 24/09/2026 | 24/09/2026 | Coursera - Module 6 |
+| 5 | Module 7: Cơ sở dữ liệu<br>Trong buổi học, tôi đã so sánh mô hình dữ liệu quan hệ và NoSQL; tìm hiểu Amazon RDS và DynamoDB; xem xét cấu trúc dữ liệu, khả năng mở rộng và yêu cầu ứng dụng khi chọn cơ sở dữ liệu. | 25/09/2026 | 25/09/2026 | Coursera - Module 7 |
 
+### Kết quả và kiến thức thu nhận
 
-### Kết quả đạt được tuần 2:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Phác thảo được thành phần VPC và giải thích khác biệt giữa subnet công khai, riêng tư.
+* Phân biệt được Security Group với Network ACL và mô tả các kiểu kết nối thường gặp.
+* Ghép được nhu cầu lưu trữ đối tượng, khối, tệp với S3, EBS, EFS và FSx.
+* So sánh được cơ sở dữ liệu quan hệ với NoSQL và nêu vai trò của RDS, DynamoDB.

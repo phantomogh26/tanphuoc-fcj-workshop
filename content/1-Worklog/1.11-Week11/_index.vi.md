@@ -1,59 +1,35 @@
 ---
-title: "Worklog Tuần 11"
-date: 2024-01-01
-weight: 2
+title: "Nhật ký công việc tuần 11"
+date: 2026-11-23
+weight: 11
 chapter: false
 pre: " <b> 1.11. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+**Thời gian:** 23/11/2026 – 29/11/2026
 
-### Mục tiêu tuần 11:
+### Trọng tâm học tập
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Thiết kế luồng phân loại để tách tin rao đồ điện tử phù hợp khỏi quảng cáo thương mại và bài đăng khác.
+* Xử lý dữ liệu scraping bằng AI Worker và theo dõi trạng thái từng bản ghi.
+* Cung cấp dữ liệu thu thập qua FastAPI và hỗ trợ duyệt theo sản phẩm.
+* Xây dựng giao diện Macket dạng marketplace, phân nhóm đồ điện tử và mẫu MacBook.
+* Kiểm tra sự phối hợp giữa thu thập, xử lý, lưu trữ và hiển thị dữ liệu.
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+### Hoạt động học tập trong tuần
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+| --- | --- | --- | --- | --- |
+| 1 | Xây dựng quy tắc phân loại bài đăng<br>Phác thảo các bước xử lý AI và xem mẫu bài Facebook để phân biệt tin rao phù hợp, nội dung quảng bá thương mại và dấu hiệu của người bán cá nhân. | 23/11/2026 | 23/11/2026 | — |
+| 2 | Phát triển AI Worker<br>Thiết lập worker xử lý bài đăng cùng các trạng thái phân loại; xem lại phần tích hợp vector embedding và khả năng dùng để tìm sản phẩm tương tự. | 24/11/2026 | 24/11/2026 | [PostgreSQL](https://www.postgresql.org/docs/) |
+| 3 | Cung cấp tin đăng qua API backend<br>Bổ sung route FastAPI để lấy bài đã scrape và duyệt theo sản phẩm, kết nối truy vấn PostgreSQL, đồng thời rà luồng media trên S3. | 25/11/2026 | 25/11/2026 | [FastAPI Documentation](https://fastapi.tiangolo.com/) |
+| 4 | Phát triển giao diện Macket<br>Xây dựng frontend dạng marketplace, nhóm tin theo danh mục điện tử và mẫu MacBook, rồi kết nối giao diện với API backend. | 26/11/2026 | 26/11/2026 | — |
+| 5 | Kiểm tra luồng tích hợp ứng dụng<br>Kiểm thử cùng lúc Apify, ingestion, PostgreSQL trên RDS, AI Worker và ứng dụng web; log cho thấy bản ghi mới vẫn chờ do ingestion chưa tự khởi chạy worker. | 27/11/2026 | 27/11/2026 | [AWS Lambda](https://docs.aws.amazon.com/lambda/) |
 
+### Kết quả và kiến thức thu nhận
 
-### Kết quả đạt được tuần 11:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Thiết lập quy trình dùng AI để phân loại bài đăng đã thu thập.
+* Xác định dấu hiệu nhận diện tin đồ điện tử phù hợp và người bán thương mại.
+* Kết nối API backend với dữ liệu Facebook lưu trong PostgreSQL.
+* Tạo giao diện marketplace để duyệt tin theo danh mục sản phẩm.
+* Kiểm tra luồng thu thập và nhập dữ liệu thủ công giữa các thành phần.
+* Phát hiện ingestion chưa kích hoạt AI Worker tự động, khiến dữ liệu mới ở trạng thái chờ.

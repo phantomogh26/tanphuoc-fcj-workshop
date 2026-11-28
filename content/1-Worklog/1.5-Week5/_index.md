@@ -1,57 +1,33 @@
 ---
 title: "Week 5 Worklog"
-date: 2024-01-01
-weight: 1
+date: 2026-10-12
+weight: 5
 chapter: false
 pre: " <b> 1.5. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+**Period:** 12/10/2026 – 18/10/2026
 
-### Week 5 Objectives:
+### Learning Priorities
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Translate the e-commerce scenario into backend requirements and service choices.
+* Examine Lambda and API Gateway as building blocks for request-driven serverless applications.
+* Relate DynamoDB data modeling to the ways an application reads and writes information.
+* Compare SNS and SQS in a loosely coupled, event-driven design.
+* Review the proposed architecture and its performance and cost trade-offs.
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+### Learning Activities Completed
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| 1 | Analyze the Customer Use Case and Backend Requirements<br>I reviewed the e-commerce scenario; identified the backend service to migrate; broke down request handling, data storage, asynchronous work, architecture components, and constraints. | 12/10/2026 | 12/10/2026 | Customer #1: Use Case and Requirements<br>Customer #1: Requirements Breakdown<br>Course Module 1 |
+| 2 | Select a Serverless Compute Service with AWS Lambda<br>I reviewed serverless computing and Lambda Function, Runtime, Handler, Trigger, and Execution Role; traced how API Gateway invokes Lambda; identified suitable web-backend use cases. | 13/10/2026 | 13/10/2026 | Selecting a Serverless Compute Service<br>AWS Lambda Exploration<br>Compute on AWS |
+| 3 | Choose a Database Service with Amazon DynamoDB<br>I reviewed scenario data needs; studied DynamoDB tables, items, attributes, partition keys, and sort keys; related access patterns to database design and service selection. | 14/10/2026 | 14/10/2026 | Choosing an AWS Database Service<br>DynamoDB Exploration<br>Databases on AWS |
+| 4 | Design Event-Driven and Decoupled Application Components<br>I studied event-driven and asynchronous communication; reviewed SNS topics, publishers, and subscribers; studied SQS queues, buffering, SNS versus SQS use cases, and benefits of decoupling. | 15/10/2026 | 15/10/2026 | Building Event-Driven Architectures<br>SNS Exploration<br>Decoupling Solutions on AWS |
+| 5 | Review the Serverless Backend Solution and Architecture Optimizations<br>I traced API Gateway, Lambda, DynamoDB, SNS, and SQS; reviewed performance and cost recommendations, Exercise 1, the proof-of-concept challenge, and the assessment in relation to the MacBook deal discovery application. | 16/10/2026 | 16/10/2026 | Customer #1: Solution Overview<br>Exercise 1 Walkthrough<br>Architecture Optimizations for Week 1 |
 
+### Key Takeaways
 
-### Week 5 Achievements:
-
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Mapped customer requirements to a serverless backend design.
+* Can explain how API Gateway, Lambda, and DynamoDB support a web backend.
+* Can distinguish SNS notifications from SQS-based buffering and background processing.
+* Reviewed performance and cost factors in the proposed design for the MacBook deal discovery application.

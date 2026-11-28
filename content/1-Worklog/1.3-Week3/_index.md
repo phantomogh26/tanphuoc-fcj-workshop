@@ -1,57 +1,32 @@
 ---
 title: "Week 3 Worklog"
-date: 2024-01-01
-weight: 1
+date: 2026-09-28
+weight: 3
 chapter: false
 pre: " <b> 1.3. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+**Period:** 28/09/2026 – 04/10/2026
 
-### Week 3 Objectives:
+### Learning Priorities
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Get acquainted with AWS examples in AI, machine learning, generative AI, and analytics.
+* Review account protection through IAM, least privilege, and multi-factor authentication.
+* Understand encryption and key management as parts of data protection.
+* Separate the roles of monitoring, audit, configuration tracking, and multi-account governance services.
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+### Learning Activities Completed
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| 1 | Module 8: AI/ML and Data Analytics<br>I distinguished AI, Machine Learning, Deep Learning, and Generative AI; reviewed introductory AWS use cases and how data collection, storage, processing, and analysis support data-driven workloads. | 28/09/2026 | 28/09/2026 | Coursera - Module 8 |
+| 2 | Module 9: Security - Shared Responsibility and IAM<br>I reviewed the Shared Responsibility Model; studied IAM users, groups, roles, and policies; understood least privilege, authentication, authorization, and MFA. | 29/09/2026 | 29/09/2026 | Coursera - Module 9 |
+| 3 | Module 9: Security - Data Protection<br>I reviewed encryption at rest and in transit; understood AWS KMS for encryption key management and security controls for accounts, workloads, and data. | 30/09/2026 | 30/09/2026 | Coursera - Module 9 |
+| 4 | Module 10: Monitoring, Compliance, and Governance - Monitoring<br>I studied CloudWatch metrics, logs, dashboards, and alarms; understood CloudTrail events and distinguished operational monitoring from API activity auditing. | 01/10/2026 | 01/10/2026 | Coursera - Module 10 |
+| 5 | Module 10: Monitoring, Compliance, and Governance - Governance<br>I reviewed AWS Config, Organizations, AWS Health, and Trusted Advisor for configuration tracking, multi-account governance, operational information, and best-practice guidance. | 02/10/2026 | 02/10/2026 | Coursera - Module 10 |
 
+### Key Takeaways
 
-### Week 3 Achievements:
-
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Can recognize introductory AI/ML and analytics use cases on AWS.
+* Can explain how the Shared Responsibility Model and IAM inform resource access.
+* Can describe encryption and KMS in the context of protecting cloud data.
+* Can differentiate CloudWatch, CloudTrail, AWS Config, Organizations, AWS Health, and Trusted Advisor.

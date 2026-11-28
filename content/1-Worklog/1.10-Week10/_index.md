@@ -1,57 +1,35 @@
 ---
 title: "Week 10 Worklog"
-date: 2024-01-01
-weight: 2
+date: 2026-11-16
+weight: 10
 chapter: false
 pre: " <b> 1.10. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+**Period:** 16/11/2026 – 22/11/2026
 
-### Week 10 Objectives:
+### Learning Priorities
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Compare options for collecting posts from Facebook groups and choose an approach for ongoing use.
+* Build an automated pipeline for gathering listings of used electronics.
+* Control collection expense and filter out irrelevant commercial-seller content.
+* Move normalized scraping results into PostgreSQL in a repeatable way.
+* Prepare the collector to run in a container and on a recurring schedule.
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+### Learning Activities Completed
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| 1 | Test open-source Facebook crawlers<br>Tried an initial crawler built on public libraries, then investigated installation dependencies and JSON parsing failures before looking at alternatives. | 16/11/2026 | 16/11/2026 | [GitHub](https://github.com/) |
+| 2 | Compare Apify Facebook scraping Actors<br>Ran an initial Actor and assessed its cost profile and the large share of posts coming from commercial sellers. | 17/11/2026 | 17/11/2026 | [Apify Store](https://apify.com/store) |
+| 3 | Refine the collection setup<br>Switched to a lower-cost Actor, shortlisted active groups, and tuned sorting, post recency, collection settings, and seller-exclusion rules. | 18/11/2026 | 18/11/2026 | [Apify Documentation](https://docs.apify.com/) |
+| 4 | Build the Python ingestion module<br>Added run initiation and dataset retrieval, normalized posts and author, image, and metadata fields, and implemented deduplication and database insertion. | 19/11/2026 | 19/11/2026 | [Apify API](https://docs.apify.com/api/v2) |
+| 5 | Prepare container and scheduled execution<br>Set up Docker for development and prepared an AWS Lambda execution flow targeting a ten-minute collection interval; reviewed logs and error handling. | 20/11/2026 | 20/11/2026 | [Docker](https://docs.docker.com/), [AWS Lambda](https://docs.aws.amazon.com/lambda/) |
 
+### Key Takeaways
 
-### Week 10 Achievements:
-
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Compared several Facebook collection approaches and noted the drawbacks of the first open-source crawler.
+* Selected an external scraping option that better matched reliability and budget needs.
+* Lowered the estimated scraping charge from about $5 to $0.20 per 1,000 posts by changing Apify Actors.
+* Compiled active groups relevant to second-hand electronics.
+* Implemented the collector, structured ingestion, duplicate checks, and commercial-seller filtering.
+* Prepared the pipeline for container packaging and recurring execution.

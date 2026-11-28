@@ -1,57 +1,32 @@
 ---
 title: "Week 6 Worklog"
-date: 2024-01-01
-weight: 1
+date: 2026-10-19
+weight: 6
 chapter: false
 pre: " <b> 1.6. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+**Period:** 19/10/2026 – 25/10/2026
 
-### Week 6 Objectives:
+### Learning Priorities
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Turn the clickstream scenario into requirements for collecting and analyzing data.
+* Assess S3 as the storage layer and Kinesis Data Firehose as an ingestion option.
+* Follow the path from incoming data to Athena queries and QuickSight visualizations.
+* Relate the course architecture to the planned Apify-to-AWS data flow.
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+### Learning Activities Completed
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| 1 | Analyze the Clickstream Data Analytics Use Case<br>I reviewed why the software company collects clickstream data; broke down source, ingestion, storage, query, and visualization requirements; reviewed AWS data service categories. | 19/10/2026 | 19/10/2026 | Customer #2: Use Case and Requirements<br>Customer #2: Requirements Breakdown<br>An Overview of Data Analytics on AWS |
+| 2 | Select Amazon S3 as the Analytics Storage Layer<br>I studied S3 for analytics; reviewed buckets, objects, storage classes, and access patterns; studied Cross-Region Replication and object lifecycle for durability and storage management. | 20/10/2026 | 20/10/2026 | Why Amazon S3 for Storage?<br>Exploring Amazon S3<br>Amazon S3 Cross-Region Replication and Object Lifecycle |
+| 3 | Choose a Data Ingestion Service with Amazon Kinesis<br>I distinguished batch and streaming ingestion; studied Kinesis Data Firehose delivery to storage; compared Kinesis options for the customer scenario. | 21/10/2026 | 21/10/2026 | Choosing a Service for Data Ingestion<br>Exploring Amazon Kinesis<br>Differences Between Amazon Kinesis Services |
+| 4 | Query and Visualize Analytics Data<br>I reviewed how Athena queries S3 data and QuickSight visualizes results; traced the flow from Kinesis Data Firehose to S3, Athena, and QuickSight; considered how results support business decisions. | 22/10/2026 | 22/10/2026 | Accessing the Ingested Data<br>Exploring Amazon Athena<br>Visualizing the Data |
+| 5 | Review the Data Analytics Architecture and Optimization Options<br>I summarized S3, Kinesis Data Firehose, Athena, and QuickSight; studied Week 2 optimizations, Exercise 2, proof-of-concept challenge, and assessment; compared with the proposed Apify-to-AWS project flow. | 23/10/2026 | 23/10/2026 | Customer #2: Solution Overview<br>Exercise 2 Walkthrough<br>Architecture Optimizations for Week 2 |
 
+### Key Takeaways
 
-### Week 6 Achievements:
-
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Outlined the stages of a serverless analytics pipeline for the customer scenario.
+* Can describe how S3 and Kinesis Data Firehose support storage and ingestion.
+* Can explain how Athena and QuickSight query and present analytics data.
+* Connected the course pattern to the planned Apify-to-AWS flow.

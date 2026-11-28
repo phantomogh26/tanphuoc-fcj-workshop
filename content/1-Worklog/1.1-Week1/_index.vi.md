@@ -1,59 +1,32 @@
 ---
-title: "Worklog Tuần 1"
-date: 2024-01-01
+title: "Nhật ký công việc tuần 1"
+date: 2026-09-14
 weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+**Thời gian:** 14/09/2026 – 20/09/2026
 
-### Mục tiêu tuần 1:
+### Trọng tâm học tập
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Hình thành bức tranh rõ ràng về cách cung cấp dịch vụ đám mây, lợi ích và các mô hình dịch vụ chính.
+* Làm rõ trách nhiệm bảo mật được phân chia ra sao và vì sao hạ tầng toàn cầu AWS quan trọng.
+* So sánh các cách vận hành workload, từ máy ảo đến phi máy chủ và container.
+* Liên hệ Region, Availability Zone, edge location và CloudFormation với giải pháp có khả năng phục hồi, triển khai nhất quán.
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+### Hoạt động học tập trong tuần
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+| --- | --- | --- | --- | --- |
+| 1 | Module 1: Giới thiệu về đám mây<br>Trong buổi học, tôi đã định nghĩa điện toán đám mây và cung cấp tài nguyên theo nhu cầu; tìm hiểu đặc điểm, mô hình dịch vụ và triển khai; tổng kết tính linh hoạt, co giãn, khả năng mở rộng và định giá theo mức sử dụng. | 14/09/2026 | 14/09/2026 | Coursera - Module 1 |
+| 2 | Module 2: Điện toán đám mây - Nền tảng EC2<br>Trong buổi học, tôi đã tìm hiểu tài nguyên điện toán, EC2 instance và dòng instance, AMI, cấp phát tài nguyên, lựa chọn định giá và các yếu tố ảnh hưởng chi phí. | 15/09/2026 | 15/09/2026 | Coursera - Module 2 |
+| 3 | Module 2: Điện toán đám mây - Mở rộng và tích hợp<br>Trong buổi học, tôi đã tìm hiểu cách Elastic Load Balancing phân phối lưu lượng, Auto Scaling điều chỉnh dung lượng và cơ chế nhắn tin, hàng đợi giúp tách rời các thành phần. | 16/09/2026 | 16/09/2026 | Coursera - Module 2 |
+| 4 | Module 3: Khám phá các dịch vụ điện toán<br>Trong buổi học, tôi đã so sánh EC2 với AWS Lambda; tìm hiểu Amazon ECS và EKS; xem xét Elastic Beanstalk và trường hợp sử dụng phù hợp của từng lựa chọn điện toán. | 17/09/2026 | 17/09/2026 | Coursera - Module 3 |
+| 5 | Module 4: Mở rộng ra toàn cầu<br>Trong buổi học, tôi đã tìm hiểu Region, Availability Zone và edge location; vai trò của hạ tầng toàn cầu đối với tính sẵn sàng, khả năng chịu lỗi và độ trễ thấp; xem xét CloudFormation cho Infrastructure as Code. | 18/09/2026 | 18/09/2026 | Coursera - Module 4 |
 
+### Kết quả và kiến thức thu nhận
 
-### Kết quả đạt được tuần 1:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Giải thích được mô hình đám mây, lợi ích và các lựa chọn dịch vụ, triển khai phổ biến.
+* Mô tả được cách phân chia trách nhiệm bảo mật và vai trò của hạ tầng toàn cầu AWS.
+* Phân biệt được EC2, Lambda, dịch vụ container và Elastic Beanstalk ở mức khái niệm.
+* Nêu được cách cân bằng tải, Auto Scaling và CloudFormation hỗ trợ giải pháp đám mây.

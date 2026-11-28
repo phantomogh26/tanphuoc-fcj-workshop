@@ -1,58 +1,35 @@
 ---
-title: "Worklog Tuần 12"
-date: 2024-01-01
-weight: 2
+title: "Nhật ký công việc tuần 12"
+date: 2026-11-30
+weight: 12
 chapter: false
-pre: " <b> 1.12 </b> "
+pre: " <b> 1.12. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
-### Mục tiêu tuần 12:
+**Thời gian:** 30/11/2026 – 06/12/2026
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+### Trọng tâm học tập
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+* Rà soát các dịch vụ Macket đã triển khai và xác nhận cách EC2, RDS PostgreSQL, S3 kết nối với nhau.
+* Cải thiện kết nối mạng riêng giữa máy chủ ứng dụng và S3.
+* Kiểm tra log vận hành, kết quả ingestion, điểm nghẽn tích hợp và cơ hội giảm chi phí.
+* Cập nhật sơ đồ kiến trúc theo môi trường thực tế.
+* Tổng hợp tình hình triển khai và chuẩn bị báo cáo thực tập cuối kỳ.
 
+### Hoạt động học tập trong tuần
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+| --- | --- | --- | --- | --- |
+| 1 | Kiểm tra tài nguyên và quyền truy cập<br>Xác nhận kết nối giữa EC2, PostgreSQL trên RDS và S3, sau đó rà soát Security Group cùng quyền trên tài nguyên. | 30/11/2026 | 30/11/2026 | [Amazon VPC](https://docs.aws.amazon.com/vpc/) |
+| 2 | Định tuyến lưu lượng S3 qua VPC Gateway Endpoint<br>Cấu hình S3 Gateway VPC Endpoint cho kết nối EC2 đến S3, kiểm tra bảng định tuyến liên quan và theo dõi đường đi của request S3. | 01/12/2026 | 01/12/2026 | [Gateway Endpoints](https://docs.aws.amazon.com/vpc/latest/privatelink/gateway-endpoints.html) |
+| 3 | Rà soát tình trạng ứng dụng và chi phí<br>Kiểm tra log ứng dụng, kết quả ingestion và vấn đề AI Worker còn tồn đọng; cân nhắc các hướng giảm chi phí, tăng độ tin cậy và tự động hóa. | 02/12/2026 | 02/12/2026 | [AWS Pricing Calculator](https://calculator.aws/) |
+| 4 | Cập nhật sơ đồ kiến trúc đám mây<br>Chỉnh sơ đồ để thể hiện dịch vụ đã triển khai, bố trí subnet và các kết nối giữa thành phần. | 03/12/2026 | 03/12/2026 | — |
+| 5 | Tổng kết triển khai và chuẩn bị tài liệu bàn giao<br>Ghi lại kết quả dự án, giới hạn kỹ thuật và hướng cải thiện tiếp theo, đồng thời hoàn thiện báo cáo thực tập cuối kỳ. | 04/12/2026 | 05/12/2026 | — |
 
-### Kết quả đạt được tuần 12:
+### Kết quả và kiến thức thu nhận
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Rà soát tình trạng hoạt động của Macket và môi trường AWS.
+* Thiết lập S3 Gateway VPC Endpoint để tài nguyên trong VPC truy cập S3 theo đường riêng.
+* Kiểm tra lại quy tắc mạng, quyền tài nguyên và chi phí hạ tầng.
+* Ghi nhận các vấn đề tích hợp còn tồn đọng cùng phương án xử lý tiềm năng.
+* Cập nhật sơ đồ kiến trúc cho khớp với cấu hình đã triển khai.
+* Tổng kết công việc dự án và chuẩn bị tài liệu kỹ thuật cuối kỳ.
