@@ -1,6 +1,6 @@
-baseURL = "https://tanphuoc-aws.workshop.id.vn/"
+baseURL = "https://macket.io.vn/workshoptanphuoc/"
 relativeURLs = false
-canonifyURLs = false
+canonifyURLs = true
 defaultContentLanguage = "en"
 
 # Change the default theme to be use when building the site with Hugo

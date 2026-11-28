@@ -27,7 +27,7 @@ chapter: false
 
 &emsp; **Internship Duration:** From 14/09/2026 to 14/12/2026
 
-![Pham Tan Phuoc profile picture](/images/avatar.png)
+<img src="/images/avatar.png" alt="Pham Tan Phuoc profile picture" width="240">
 
 ### Report Content
 
