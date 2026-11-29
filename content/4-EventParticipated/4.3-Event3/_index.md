@@ -1,195 +1,121 @@
 ---
-title: "Hear, Think, Speak"
-date: 2026-10-24
+title: "Event 3"
+date: 2026-11-14
 weight: 3
 chapter: false
 pre: " <b> 4.3. </b> "
 ---
 
-# Summary Report: “Hear, Think, Speak”
+# Summary Report: “Cloud Mastery”
 
 ### Event Objectives
 
-- Understand the concepts of **AI Agents**, Agentic AI, and Agentic Systems
-- Explore AI-powered application security and automated security testing
-- Learn how **AWS Resource Access Manager (AWS RAM)** enables secure resource sharing across multiple AWS accounts
-- Understand multi-account architecture, resource permissions, and centralized governance
-- Explore the architecture and implementation of **Voice AI Agents on AWS**
-- Understand the trade-offs between different voice agent architectures and their practical applications
+- Understand how to build, deploy, and manage AI agents using **Amazon Bedrock AgentCore**
+- Explore agent observability, memory management, identity, and runtime capabilities
+- Learn how to integrate AI agents with enterprise systems and external tools
+- Understand the challenges of adopting AI in enterprise environments
+- Explore practical approaches to improving AI scalability, security, reliability, and cost efficiency
 
 ### Key Highlights
 
-#### AI Agents and Automated Application Security
+#### Agent Performance Meets Service Health: Understanding Agent Observability
 
-- Understand the concepts of **AI Agents**, Agentic AI, and Agentic Systems
-- Explore the overview of Amazon Bedrock AgentCore, including Runtime and Memory
-- Understand how autonomous AI agents can support application security throughout the development lifecycle
-- Explore the **Frontier Agent** and its three main capabilities:
-  - **Design Review:** Analyze architecture documents before code is written
-  - **Code Review:** Automatically scan Pull Requests for vulnerabilities and exposed secrets
-  - **Penetration Testing:** Autonomously test running applications for security vulnerabilities
-- Understand how AI agents use autonomous reasoning to plan and execute security tasks
-- Explore how AI-powered security agents verify vulnerabilities through actual exploitation rather than relying solely on theoretical findings
+- Understand why monitoring agent performance requires visibility into the underlying execution process
+- Explore **Amazon Bedrock AgentCore Observability**
+- Track agent execution through traces, spans, and telemetry
+- Monitor performance metrics, token usage, and latency
+- Identify errors and troubleshoot individual agent steps
+- Understand the importance of observability for compliance, traceability, and root-cause analysis
 
-#### Securing Web Applications with AWS Security Agent
+#### AgentCore Memory: Building Context-Aware Agents
 
-- Understand the limitations of traditional security testing:
-  - Manual penetration testing is time-consuming
-  - Specialized security experts are expensive
-  - Testing coverage can vary depending on individual expertise
-  - Third-party security audits can incur significant operational costs
-- Explore how AWS Security Agent integrates into GitHub and GitLab Pull Requests
-- Learn how automated code review provides comments directly on lines of code
-- Understand how Auto-PR Fixes suggest valid code patches
-- Examine the pricing model based on task-hours and the available free trial
-- Recognize critical limitations of autonomous security agents:
-  - **Auth Blocks:** MFA, biometrics, and mTLS can prevent agents from completing security tasks
-  - **Logic Flaws:** Business-logic vulnerabilities are difficult to detect without sufficient context
-  - **Task-Hour Accumulation:** Complex applications can consume task-hours quickly, making monitoring essential
+- Understand the differences between **Short-Term Memory** and **Long-Term Memory**
+- Explore how agents store and retrieve memories across sessions
+- Learn about semantic and episodic memory
+- Understand memory extraction, consolidation, and retrieval processes
+- Explore namespace-based memory organization and data isolation
+- Learn how AgentCore Memory supports automated memory management and context-aware interactions
+- Identify common memory challenges, including retrieval accuracy, privacy, security, and observability
 
-#### AWS Resource Access Manager: Secure Resource Sharing Across AWS Accounts
+#### Authorization in Bedrock AgentCore Gateway
 
-- Understand how **AWS Resource Access Manager (AWS RAM)** enables secure sharing of AWS resources across accounts, Organizational Units (OUs), and entire AWS Organizations
-- Explore the multi-account challenge and why sharing resources is preferable to duplicating them
-- Understand the core components of a resource share:
-  - **Resources:** AWS resources that are shared
-  - **Principals:** AWS accounts, OUs, organizations, IAM roles, and users
-  - **Managed Permissions:** Define the allowed actions and access conditions
-  - **Resource Shares:** Regional containers that connect resources, principals, and permissions
-- Learn the end-to-end resource-sharing workflow:
-  - Enable sharing with AWS Organizations
-  - Create a resource share
-  - Add resources
-  - Add principals
-  - Attach managed permissions
-- Explore the different categories of shareable AWS resources, including:
-  - **Compute and Capacity:** EC2 Capacity Reservations, Capacity Blocks for ML, Dedicated Hosts
-  - **Data, AI, and Operations:** Glue Data Catalog, databases, Amazon Bedrock custom models, SageMaker AI resources
-  - **Networking:** VPC subnets, Transit Gateways, Route 53 Resolver rules, Cloud WAN
-  - **Security and Resilience:** AWS Private CA, CloudHSM backups, Network Firewall policies
-- Understand the differences between resource ownership and consumer access
-- Explore how consumers access shared resources through native AWS service consoles, CLI, and APIs
+- Understand how **Amazon Bedrock AgentCore Gateway** connects AI agents with external tools and APIs
+- Explore inbound and outbound authorization workflows
+- Learn how OAuth 2.0 and JWT tokens support secure access
+- Understand workload identity and token exchange
+- Explore how **AgentCore Identity** manages credentials, authorization, and secure access to external resources
 
-#### Deep Dive: AWS RAM Permissions, Organizations, Regions, and Availability Zones
+#### Building and Scaling Agents with AgentCore Runtime and Strands
 
-- Understand how **AWS RAM Managed Permissions** control access to shared resources
-- Explore default and customer-managed permissions
-- Learn how permissions define allowed actions, resource ARNs, principals, and additional conditions
-- Understand how consumer IAM policies and Service Control Policies (SCPs) provide additional access restrictions
-- Explore how AWS Organizations enables OU-targeted, invitation-free, membership-driven resource sharing
-- Understand regional resource-sharing limitations and the handling of global resources
-- Learn why Availability Zone IDs (AZ IDs) should be used instead of relying on AZ names when sharing subnets across accounts
-- Explore how AZ names can map differently between accounts while AZ IDs remain consistent
+- Understand the architecture of **Amazon Bedrock AgentCore Runtime**
+- Explore how **Strands Agents** can be deployed using AgentCore Runtime
+- Learn about the universal agent architecture and its inbound/outbound components
+- Understand how agents interact with tools and external services
+- Explore workload access tokens and secure agent execution
+- Learn how to scale agent workloads while maintaining consistent execution environments
 
-#### Enterprise Architecture: AWS RAM in Multi-Account Environments
+#### AI in Enterprise: From Individual Agents to Enterprise-Scale Solutions
 
-- Understand how AWS RAM supports centralized infrastructure management in enterprise landing zones
-- Explore the **Shared VPC** architecture, allowing multiple accounts to use centrally managed network infrastructure
-- Learn how shared subnets enable workload accounts to launch resources without duplicating VPC infrastructure
-- Understand how centralized networking improves resource utilization and reduces unnecessary duplication
-- Explore enterprise use cases involving shared services, security tooling, DNS, logging, and data platforms
-- Understand how AWS RAM supports hub-and-spoke architectures and centralized resource management
-- Learn operational best practices involving:
-  - **AWS CloudTrail:** Audit resource-sharing activities
-  - **Amazon EventBridge:** Monitor resource-sharing state changes
-  - **AWS CloudFormation:** Manage resource shares through Infrastructure as Code
-- Recognize the importance of quotas, AZ IDs, permission management, and ongoing resource monitoring
+- Understand the challenges of scaling AI agents across enterprise environments
+- Explore the Cox Automotive case study on security and scalability
+- Learn how multiple specialized agents can be consolidated into a unified platform
+- Examine the transition from individual support agents to a centralized agent platform
+- Understand how AI automation can improve operational efficiency and reduce manual workloads
+- Explore practical applications of AI in enterprise customer support and business operations
 
-#### Voice AI on AWS: Building Enterprise-Ready Voice Agents
+#### Building Enterprise AI Solutions with AWS: The Restaurant Case Study
 
-- Understand the architecture of a Voice AI system deployed within a customer's AWS account
-- Explore the integration of web applications, softphones, phone calls, LLMs, and backend APIs
-- Learn how **Amazon Bedrock** provides LLM capabilities through PrivateLink
-- Understand the roles of AWS services in the architecture:
-  - **AWS WAF and Application Load Balancer:** Handle web traffic and application access
-  - **Amazon EC2:** Support SIP server infrastructure
-  - **Amazon EKS:** Run voice agent workers
-  - **Amazon S3:** Store call recordings and related outputs
-  - **Amazon RDS and ElastiCache:** Support application data and caching
-- Explore the anatomy of a voice call:
-  - **Media Server:** Manage WebRTC communication
-  - **Noise Cancellation:** Improve audio quality using Krisp
-  - **Voice Activity Detection (VAD):** Detect speech and manage conversation turns using Silero and Smart Turn
-  - **Speech-to-Text (STT):** Convert incoming speech into text
-  - **LLM and Flow Engine:** Process user requests, execute tools, and retrieve information
-  - **Text-to-Speech (TTS):** Convert generated responses into speech
-- Understand latency considerations during voice interactions, including end-of-turn waiting time, LLM first-token latency, and interruption handling
-- Explore post-call processing, including recording storage in S3, transcription, summarization, quality-control scorecards, and webhook integration
-
-#### Real-World Voice AI Implementation: Vietnamese Banking Use Case
-
-- Explore a proof of concept involving a top-tier Vietnamese bank
-- Understand how voice agents support inbound and outbound banking interactions
-- Examine practical use cases:
-  - **Inbound Calls:** Handle card locking and transaction lookup requests
-  - **Identity Verification:** Verify citizen ID and date of birth, with escalation to human agents after unsuccessful attempts
-  - **Outbound Calls:** Conduct credit-card offer calls using scripted conversations
-  - **Core Banking Integration:** Interact with banking systems through published APIs
-- Review the reported implementation results:
-  - 799 test calls within one month
-  - 93% intent match across 871 labeled conversation turns
-  - 35/35 outbound outcomes classified correctly
-- Understand how human spot-checking and labeled data help evaluate system performance
-
-#### Three Ways to Build a Voice Agent
-
-- Understand three different approaches to voice agent architecture:
-  - **Cascade Architecture:** ASR → LLM → TTS, separating speech recognition, language processing, and speech generation
-  - **Speech-to-Speech (S2S):** A single speech model processes audio input and generates audio output
-  - **Full-Duplex S2S:** Supports simultaneous listening and speaking through separate audio streams
-- Compare the approaches in terms of latency, naturalness, control, cost, and language support
-- Understand the advantages of cascade architecture, particularly its ability to provide checkpoints and greater control over generated responses
-- Explore the potential of S2S models to preserve tone and emotional characteristics
-- Recognize the challenges of full-duplex voice systems, including operational complexity and infrastructure costs
-- Understand the current trade-offs between managed AWS services and self-hosted components
+- Understand the gap between academic AI projects and real-world enterprise requirements
+- Explore the four pillars of enterprise AI:
+  - **The Cloud:** Infrastructure and operational foundation
+  - **The Four Pillars:** Reliability, security, scalability, and cost efficiency
+  - **The AI Workflow:** Integrating data, AI models, features, and users
+  - **The Road Ahead:** Moving from prototypes to production-ready solutions
+- Understand the importance of using AI wisely by selecting appropriate models for different tasks
+- Explore the AWS AI toolbox, including **AWS Lambda**, **Amazon Bedrock**, and **Amazon Bedrock AgentCore**
+- Learn why enterprise AI requires more than just an AI model, including data pipelines, security, reliability, and scalability
+- Examine the restaurant business scenario, from a home-kitchen prototype to an enterprise restaurant chain and centralized cloud kitchen
 
 ### Key Takeaways
 
-#### AI Agent Development and Security
+#### AI Agent Development
 
-- Understand how autonomous AI agents can support design reviews, code reviews, and penetration testing
-- Recognize the potential of AI agents to reduce the time and operational costs associated with traditional security testing
-- Understand that automated security testing still faces challenges involving authentication, business logic, and resource consumption
-- Recognize the importance of integrating security testing throughout the software development lifecycle
+- Understand the importance of observability when monitoring and troubleshooting AI agents
+- Recognize the differences between short-term and long-term memory
+- Understand how memory improves context retention and personalization across sessions
+- Learn how AgentCore Gateway and Identity support secure agent-to-tool interactions
+- Recognize the role of AgentCore Runtime in deploying and scaling AI agents
 
-#### AWS Architecture and Resource Management
+#### AWS Architecture and Services
 
-- Understand how **AWS RAM** enables resource sharing without duplicating infrastructure across AWS accounts
-- Distinguish between resources, principals, managed permissions, and resource shares
-- Understand how AWS Organizations and SCPs support centralized governance and least-privilege access
-- Recognize the importance of Regions and AZ IDs when designing multi-account architectures
-- Learn how shared VPCs and centralized networking can improve infrastructure utilization and consistency
-- Understand the role of CloudTrail, EventBridge, and CloudFormation in resource-sharing operations
+- Understand the capabilities of **Amazon Bedrock AgentCore** and its components
+- Learn how AWS services support agent execution, memory management, monitoring, and authorization
+- Recognize the importance of integrating security and identity management into AI architectures
+- Understand how AWS Lambda, Amazon Bedrock, and AgentCore can support different stages of enterprise AI applications
 
-#### Voice AI and Enterprise Applications
+#### Enterprise AI Implementation
 
-- Understand the main components involved in building an end-to-end Voice AI system
-- Recognize how Amazon Bedrock can be integrated with voice processing pipelines
-- Understand the importance of latency, interruption handling, and conversation-turn detection
-- Compare cascade, speech-to-speech, and full-duplex architectures
-- Recognize the importance of integrating voice agents with existing enterprise APIs and backend systems
-- Understand how real-world performance metrics can be used to evaluate AI-powered customer interactions
+- Understand the differences between academic AI prototypes and enterprise production systems
+- Recognize the importance of reliability, security, scalability, and cost efficiency
+- Learn how to select appropriate AI models based on specific tasks
+- Understand the value of consolidating multiple specialized agents into a unified platform
+- Recognize the importance of building a complete AI solution rather than focusing only on the model
 
 ### Applying to Work
 
-- Consider AI agents for automating design reviews, code reviews, and security testing in software development workflows
-- Evaluate authentication requirements and business-logic limitations before relying on autonomous security agents
-- Use **AWS RAM** when designing multi-account architectures that require centralized resource sharing
-- Apply managed permissions, IAM policies, and SCP guardrails to enforce least-privilege access
-- Consider shared VPC architectures when multiple workload accounts need to use common networking infrastructure
-- Use CloudTrail and EventBridge to monitor and audit resource-sharing activities
-- Consider Amazon Bedrock when integrating LLM capabilities into voice-based applications
-- Evaluate latency, accuracy, language support, and operational costs when choosing a Voice AI architecture
-- Design post-call processing workflows to store recordings, generate transcripts, summarize conversations, and evaluate interaction quality
+- Apply **Amazon Bedrock AgentCore Observability** concepts when monitoring agent execution and troubleshooting unexpected behavior
+- Consider short-term and long-term memory when designing AI applications that require context retention across sessions
+- Use appropriate identity and authorization mechanisms when connecting agents to external APIs and services
+- Consider AgentCore Runtime when designing scalable AI agent deployments
+- Evaluate security, reliability, scalability, and cost efficiency before deploying AI solutions into production
+- Select AI models and AWS services based on specific application requirements rather than using a single approach for every task
 
 ### Event Experience
 
-Attending **Hear, Think, Speak** provided an opportunity to explore several practical applications of AI and AWS technologies, ranging from autonomous security agents to enterprise resource management and voice-based AI systems.
+Attending **Cloud Mastery** provided an opportunity to deepen my understanding of AWS services and their applications in building enterprise-ready AI solutions. The sessions covered practical aspects of AI agent development, particularly observability, memory management, identity, and runtime deployment through Amazon Bedrock AgentCore.
 
-The sessions on AI agents introduced how autonomous systems can support different stages of application security, including design reviews, code reviews, and penetration testing. The AWS RAM presentation provided a deeper understanding of multi-account architectures, centralized resource sharing, and access governance, particularly through practical enterprise scenarios.
+The enterprise AI presentations also provided valuable perspectives on the challenges of moving from prototypes to production environments. Through real-world examples such as Cox Automotive and the restaurant business scenario, I gained a better understanding of how scalability, security, reliability, and cost efficiency influence enterprise architecture decisions.
 
-The Voice AI session was especially valuable because it demonstrated how different technologies can work together to build an end-to-end conversational system. The Vietnamese banking use case provided a practical perspective on integrating AI agents with existing enterprise infrastructure while considering latency, accuracy, and operational requirements.
+> Cloud Mastery expanded my knowledge of Amazon Bedrock AgentCore and enterprise AI architecture while helping me better understand the technical and operational considerations involved in deploying scalable AI solutions.
 
-> Hear, Think, Speak expanded my understanding of AI agents, AWS multi-account architecture, and Voice AI systems while providing practical insights into the challenges of deploying secure, scalable, and reliable AI solutions in enterprise environments.
-
-![Hear, Think, Speak event](/images/4-EventParticipated/4.3-Hear-Think-Speak/event-image.jpg)
+![Cloud Mastery event](/images/4-EventParticipated/4.1-Cloud-Mastery/event-image.jpg)

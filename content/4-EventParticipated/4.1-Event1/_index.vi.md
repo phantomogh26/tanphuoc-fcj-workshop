@@ -1,121 +1,119 @@
 ---
-title: "Cloud Mastery"
-date: 2026-11-14
+title: "Event 1"
+date: 2026-10-02
 weight: 1
 chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-# Bài thu hoạch sự kiện “Cloud Mastery”
+# Bài thu hoạch sự kiện “Fireside Chat with Dr. Werner”
 
 ### Mục tiêu sự kiện
 
-- Tìm hiểu cách xây dựng, triển khai và quản lý tác nhân AI bằng **Amazon Bedrock AgentCore**.
-- Khám phá khả năng quan sát, quản lý bộ nhớ, quản lý danh tính và môi trường thực thi của tác nhân.
-- Tìm hiểu cách tích hợp tác nhân AI với các hệ thống doanh nghiệp và công cụ bên ngoài.
-- Hiểu những thách thức khi ứng dụng AI trong doanh nghiệp.
-- Tìm hiểu cách cải thiện khả năng mở rộng, bảo mật, độ tin cậy và hiệu quả chi phí của hệ thống AI.
+- Tìm hiểu quá trình phát triển của **điện toán đám mây** và tương lai của AI.
+- Hiểu những thách thức khi xây dựng và vận hành hệ thống trên quy mô toàn cầu.
+- Tìm hiểu các nguyên tắc kỹ thuật đứng sau hạ tầng phân tán của Amazon.
+- Tìm hiểu cách AI đang thay đổi ngành kỹ thuật phần mềm và vai trò của lập trình viên.
+- Hiểu tầm quan trọng của tư duy hệ thống, tinh thần chịu trách nhiệm, giao tiếp và học tập liên tục.
+- Trao đổi góc nhìn với các chuyên gia công nghệ và cộng đồng lập trình viên.
 
 ### Nội dung nổi bật
 
-#### Hiệu năng tác nhân và tình trạng dịch vụ
+#### Sự phát triển của điện toán đám mây và những bài học từ Amazon
 
-- Hiểu vì sao việc theo dõi hiệu năng tác nhân đòi hỏi khả năng quan sát toàn bộ quá trình thực thi.
-- Tìm hiểu **Amazon Bedrock AgentCore Observability**.
-- Theo dõi quá trình thực thi bằng dấu vết (trace), các bước trong dấu vết (span) và dữ liệu đo đạc (telemetry).
-- Theo dõi các chỉ số hiệu năng, lượng token sử dụng và độ trễ.
-- Phát hiện lỗi và xử lý sự cố ở từng bước thực thi.
-- Hiểu vai trò của khả năng quan sát đối với việc tuân thủ, truy vết và phân tích nguyên nhân gốc rễ.
+- Tìm hiểu những thách thức về hạ tầng mà Amazon gặp phải khi quy mô vận hành tăng lên.
+- Hiểu vì sao cơ sở dữ liệu quan hệ truyền thống gặp khó khăn trước lưu lượng và khối lượng công việc ngày càng lớn của Amazon.
+- Tìm hiểu sự cố cơ sở dữ liệu nghiêm trọng trong mùa mua sắm cuối năm đã gây thiệt hại đáng kể cho hoạt động kinh doanh.
+- Hiểu cách Amazon phân tích mẫu truy cập cơ sở dữ liệu:
+  - **70%** là truy vấn đơn giản theo cặp khóa và giá trị.
+  - **20%** là truy vấn liên quan đến các bảng riêng lẻ, độc lập với nhau.
+  - **10%** là thao tác thực sự cần đến khả năng của cơ sở dữ liệu quan hệ.
+- Tìm hiểu cách những phát hiện này ảnh hưởng đến quyết định tự xây dựng công nghệ lưu trữ khóa và giá trị phân tán của Amazon.
+- Hiểu nguồn gốc của **Amazon DynamoDB** và tầm quan trọng của việc thiết kế hạ tầng theo nhu cầu thực tế.
+- Nhận ra vì sao hệ thống quy mô lớn đôi khi cần giải pháp được xây dựng riêng cho một mục đích cụ thể.
 
-#### AgentCore Memory và khả năng ghi nhớ ngữ cảnh
+#### Xây dựng hệ thống đáng tin cậy trên quy mô toàn cầu
 
-- Phân biệt **bộ nhớ ngắn hạn** và **bộ nhớ dài hạn**.
-- Tìm hiểu cách tác nhân lưu và truy xuất thông tin qua nhiều phiên.
-- Tìm hiểu bộ nhớ ngữ nghĩa và bộ nhớ tình tiết.
-- Hiểu các bước trích xuất, tổng hợp và truy xuất thông tin đã lưu.
-- Tìm hiểu cách tổ chức bộ nhớ theo không gian tên (namespace) và cách cô lập dữ liệu.
-- Tìm hiểu cách AgentCore Memory tự động quản lý bộ nhớ và giúp tác nhân sử dụng ngữ cảnh khi tương tác.
-- Nhận diện các thách thức thường gặp về độ chính xác khi truy xuất, quyền riêng tư, bảo mật và khả năng quan sát.
+- Tìm hiểu các nguyên tắc kỹ thuật giúp hệ thống phân tán có tính sẵn sàng cao và khả năng phục hồi.
+- Khám phá bốn phương pháp vận hành quan trọng của Amazon:
+  - **Đo ở phân vị 99,9:** Độ trễ trung bình có thể che khuất trải nghiệm của người dùng gặp phản hồi chậm. Chỉ số như P99.9 giúp phát hiện các trường hợp này.
+  - **Mọi thành phần đều có thể gặp sự cố:** Thiết kế hệ thống với giả định rằng từng thành phần và hạ tầng đều có thể hỏng trong quá trình vận hành.
+  - **GameDays:** Chủ động mô phỏng sự cố để đánh giá khả năng chịu lỗi, chuyển đổi dự phòng tự động và phục hồi.
+  - **Trả theo mức sử dụng:** Hiểu cách điện toán đám mây thay đổi mô hình chi phí CNTT khi khách hàng trả tiền theo lượng tài nguyên thực tế sử dụng.
+- Nhận ra tầm quan trọng của việc tự động hóa quá trình phục hồi để giảm phụ thuộc vào thao tác thủ công.
+- Hiểu cách kỷ luật vận hành giúp duy trì độ tin cậy lâu dài của hệ thống.
 
-#### Cấp quyền truy cập trong Bedrock AgentCore Gateway
+#### Hình mẫu “Renaissance Developer” trong thời đại AI
 
-- Tìm hiểu cách **Amazon Bedrock AgentCore Gateway** kết nối tác nhân AI với công cụ và API bên ngoài.
-- Khám phá quy trình cấp quyền cho yêu cầu đi vào và đi ra.
-- Tìm hiểu cách OAuth 2.0 và mã thông báo JWT hỗ trợ truy cập an toàn.
-- Hiểu cách xác định danh tính của khối lượng công việc và trao đổi mã thông báo.
-- Tìm hiểu cách **AgentCore Identity** quản lý thông tin xác thực, cấp quyền và bảo vệ quyền truy cập tài nguyên bên ngoài.
+- Tìm hiểu cách AI thay đổi các kỹ năng mà kỹ sư phần mềm cần để làm việc hiệu quả.
+- Khám phá năm phẩm chất của **Renaissance Developer**, hình mẫu lập trình viên có kiến thức đa lĩnh vực:
+  - **Tò mò và học tập liên tục:** Học công nghệ mới, thử nghiệm công cụ chưa quen và thích nghi với những thay đổi trong cách làm kỹ thuật.
+  - **Tư duy hệ thống:** Hiểu kiến trúc tổng thể và cách từng thành phần tương tác trong hệ thống phức tạp.
+  - **Tinh thần chịu trách nhiệm:** Chịu trách nhiệm về phần mềm mình xây dựng, từ độ tin cậy và bảo mật đến cách phần mềm hoạt động trong thực tế.
+  - **Năng lực hình chữ T:** Có chuyên môn sâu trong một lĩnh vực kỹ thuật và kiến thức rộng ở các lĩnh vực liên quan.
+  - **Kỹ năng giao tiếp:** Hiểu yêu cầu của khách hàng, xác định vấn đề kinh doanh thực tế và truyền đạt các quyết định kỹ thuật.
+- Hiểu nguyên tắc **“Bạn xây dựng hệ thống thì bạn chịu trách nhiệm về hệ thống đó.”**
+- Nhận ra trách nhiệm của lập trình viên đối với cả mã do AI tạo ra.
+- Hiểu vì sao kỹ sư cần nắm các nguyên tắc rộng hơn từng ngôn ngữ lập trình hay framework cụ thể.
+- Tìm hiểu cách kết hợp chuyên môn sâu và kiến thức rộng để đưa ra quyết định kiến trúc tốt hơn.
 
-#### Xây dựng và mở rộng tác nhân với AgentCore Runtime và Strands
+#### AI và năng suất phát triển phần mềm
 
-- Tìm hiểu kiến trúc của **Amazon Bedrock AgentCore Runtime**.
-- Khám phá cách triển khai **Strands Agents** bằng AgentCore Runtime.
-- Tìm hiểu kiến trúc chung của tác nhân và các thành phần xử lý yêu cầu đi vào, đi ra.
-- Hiểu cách tác nhân tương tác với công cụ và dịch vụ bên ngoài.
-- Tìm hiểu mã thông báo truy cập cho khối lượng công việc và cách thực thi tác nhân an toàn.
-- Tìm hiểu cách mở rộng khối lượng công việc của tác nhân mà vẫn giữ môi trường thực thi nhất quán.
-
-#### Ứng dụng AI từ từng tác nhân đến quy mô doanh nghiệp
-
-- Tìm hiểu các thách thức khi mở rộng tác nhân AI trong doanh nghiệp.
-- Xem trường hợp của Cox Automotive về bảo mật và khả năng mở rộng.
-- Tìm hiểu cách hợp nhất nhiều tác nhân chuyên biệt trên một nền tảng chung.
-- Xem quá trình chuyển từ các tác nhân hỗ trợ riêng lẻ sang nền tảng quản lý tập trung.
-- Hiểu cách tự động hóa bằng AI cải thiện hiệu quả vận hành và giảm công việc thủ công.
-- Khám phá ứng dụng AI trong hỗ trợ khách hàng và vận hành doanh nghiệp.
-
-#### Xây dựng giải pháp AI doanh nghiệp với AWS qua ví dụ chuỗi nhà hàng
-
-- Hiểu khoảng cách giữa dự án AI trong học tập và yêu cầu thực tế của doanh nghiệp.
-- Tìm hiểu bốn khía cạnh khi xây dựng AI cho doanh nghiệp:
-  - **Điện toán đám mây:** Nền tảng hạ tầng và vận hành.
-  - **Bốn yếu tố cốt lõi:** Độ tin cậy, bảo mật, khả năng mở rộng và hiệu quả chi phí.
-  - **Quy trình AI:** Kết nối dữ liệu, mô hình, tính năng và người dùng.
-  - **Lộ trình triển khai:** Đưa nguyên mẫu thành giải pháp sẵn sàng vận hành thực tế.
-- Hiểu tầm quan trọng của việc chọn mô hình AI phù hợp với từng tác vụ.
-- Tìm hiểu bộ công cụ AI trên AWS, gồm **AWS Lambda**, **Amazon Bedrock** và **Amazon Bedrock AgentCore**.
-- Hiểu các yêu cầu của một hệ thống AI doanh nghiệp, từ mô hình và quy trình xử lý dữ liệu đến bảo mật, độ tin cậy và khả năng mở rộng.
-- Phân tích tình huống phát triển từ nguyên mẫu tại bếp gia đình thành chuỗi nhà hàng với bếp trung tâm phục vụ đơn trực tuyến.
+- Hiểu cách AI rút ngắn thời gian xây dựng nguyên mẫu và thử nghiệm ý tưởng.
+- Tìm hiểu cách một số công việc phát triển từng mất nhiều tuần có thể hoàn thành trong vài giờ khi có AI hỗ trợ.
+- Sử dụng AI để tăng năng suất và tiếp tục dựa vào phán đoán chuyên môn khi ra quyết định.
+- Hiểu các hạn chế của mã do AI tạo ra, gồm lỗ hổng bảo mật tiềm ẩn, tình huống biên và hiệu năng kém.
+- Nhận ra tầm quan trọng của việc rà soát, xác thực và kiểm thử kết quả do AI tạo ra trước khi triển khai thực tế.
+- Hiểu vì sao khả năng phán đoán, sáng tạo, đồng cảm và tinh thần trách nhiệm nghề nghiệp vẫn cần thiết.
+- Nhận ra giá trị của việc học và thử nghiệm công nghệ mới khi công cụ và cách làm thay đổi.
 
 ### Bài học rút ra
 
-#### Phát triển tác nhân AI
+#### Kiến trúc đám mây và hệ thống phân tán
 
-- Hiểu vai trò của khả năng quan sát khi theo dõi và xử lý sự cố của tác nhân AI.
-- Phân biệt mục đích của bộ nhớ ngắn hạn và dài hạn.
-- Hiểu cách bộ nhớ giúp duy trì ngữ cảnh và cá nhân hóa trải nghiệm qua nhiều phiên.
-- Tìm hiểu cách AgentCore Gateway và Identity bảo vệ tương tác giữa tác nhân và công cụ.
-- Nắm vai trò của AgentCore Runtime trong việc triển khai và mở rộng tác nhân AI.
+- Hiểu cách những giới hạn hạ tầng thực tế thúc đẩy sự ra đời của công nghệ mới như DynamoDB.
+- Chọn giải pháp lưu trữ dữ liệu dựa trên cách ứng dụng thực sự truy cập và xử lý dữ liệu.
+- Nắm các nguyên tắc về tính sẵn sàng cao, khả năng chịu lỗi và phục hồi tự động.
+- Hiểu vì sao các chỉ số độ trễ ở phân vị cao quan trọng khi đánh giá hiệu năng hệ thống.
+- Nhận ra giá trị của việc mô phỏng sự cố và kiểm tra khả năng vận hành thường xuyên qua GameDays.
+- Hiểu cách mô hình trả theo mức sử dụng ảnh hưởng đến kế hoạch hạ tầng và quản lý chi phí.
 
-#### Kiến trúc và dịch vụ AWS
+#### Kỹ thuật phần mềm trong thời đại AI
 
-- Hiểu khả năng của **Amazon Bedrock AgentCore** và các thành phần của dịch vụ.
-- Tìm hiểu cách các dịch vụ AWS hỗ trợ thực thi tác nhân, quản lý bộ nhớ, theo dõi và cấp quyền.
-- Nhận ra tầm quan trọng của việc tích hợp bảo mật và quản lý danh tính vào kiến trúc AI.
-- Hiểu cách AWS Lambda, Amazon Bedrock và AgentCore hỗ trợ các giai đoạn khác nhau của ứng dụng AI doanh nghiệp.
+- Hiểu cách AI thay đổi quy trình phát triển và vì sao kiến thức kỹ thuật nền tảng vẫn quan trọng.
+- Nhận ra vai trò của tư duy hệ thống khi thiết kế ứng dụng phức tạp.
+- Hiểu trách nhiệm của kỹ sư đối với chất lượng phần mềm và cách phần mềm hoạt động khi triển khai thực tế.
+- Phát triển đồng thời chuyên môn kỹ thuật sâu và kiến thức rộng ở các lĩnh vực liên quan.
+- Xem giao tiếp là một kỹ năng kỹ thuật thiết yếu, nhất là khi chuyển yêu cầu kinh doanh thành giải pháp.
+- Duy trì việc học tập khi công nghệ và công cụ phát triển thay đổi nhanh.
 
-#### Triển khai AI trong doanh nghiệp
+#### AI và năng suất của lập trình viên
 
-- Phân biệt yêu cầu của nguyên mẫu trong học tập và hệ thống đang vận hành tại doanh nghiệp.
-- Nhận ra tầm quan trọng của độ tin cậy, bảo mật, khả năng mở rộng và hiệu quả chi phí.
-- Tìm hiểu cách chọn mô hình AI theo từng tác vụ.
-- Hiểu lợi ích của việc hợp nhất các tác nhân chuyên biệt trên một nền tảng chung.
-- Nhận ra rằng mô hình là một thành phần trong giải pháp AI hoàn chỉnh.
+- Nhận ra cách AI đẩy nhanh việc tạo nguyên mẫu và phát triển phần mềm.
+- Hiểu tầm quan trọng của việc con người kiểm tra mã do AI tạo ra.
+- Đánh giá giải pháp do AI đề xuất về tính đúng đắn, bảo mật, hiệu năng và khả năng bảo trì.
+- Sử dụng AI như công cụ hỗ trợ phát triển và chịu trách nhiệm về kết quả kỹ thuật.
 
 ### Ứng dụng vào công việc
 
-- Áp dụng các khái niệm từ **Amazon Bedrock AgentCore Observability** khi theo dõi tác nhân và xử lý hành vi bất thường.
-- Cân nhắc bộ nhớ ngắn hạn và dài hạn cho ứng dụng AI cần duy trì ngữ cảnh qua nhiều phiên.
-- Chọn cơ chế quản lý danh tính và cấp quyền phù hợp khi kết nối tác nhân với API và dịch vụ bên ngoài.
-- Cân nhắc AgentCore Runtime khi thiết kế hệ thống tác nhân AI cần mở rộng.
-- Đánh giá bảo mật, độ tin cậy, khả năng mở rộng và hiệu quả chi phí trước khi đưa giải pháp AI vào vận hành thực tế.
-- Chọn mô hình AI và dịch vụ AWS theo yêu cầu cụ thể của từng ứng dụng.
+- Xem xét mẫu truy cập dữ liệu và yêu cầu của ứng dụng khi chọn cơ sở dữ liệu và thiết kế lưu trữ.
+- Áp dụng nguyên tắc chịu lỗi khi thiết kế hệ thống trên AWS để sự cố ở một thành phần không làm gián đoạn toàn bộ dịch vụ.
+- Theo dõi độ trễ ở các phân vị cao cùng những chỉ số hiệu năng khác, bên cạnh thời gian phản hồi trung bình.
+- Cân nhắc mô phỏng sự cố và cơ chế phục hồi tự động khi đánh giá độ tin cậy của hệ thống.
+- Dùng công cụ AI để tăng tốc tạo nguyên mẫu, phát triển và thử nghiệm với sự giám sát của con người.
+- Kiểm tra và kiểm thử kỹ mã do AI tạo ra trước khi tích hợp vào ứng dụng.
+- Mở rộng hiểu biết về kiến trúc hệ thống, cơ sở dữ liệu, mạng, bảo mật và thiết kế ứng dụng.
+- Cải thiện kỹ năng giao tiếp để hiểu yêu cầu, xác định đúng vấn đề và giải thích các đánh đổi kỹ thuật.
+- Chịu trách nhiệm với hệ thống trong suốt vòng đời, từ triển khai và giám sát đến xử lý sự cố và bảo trì.
 
 ### Trải nghiệm khi tham gia sự kiện
 
-Tham gia **Cloud Mastery** giúp tôi hiểu sâu hơn về các dịch vụ AWS và cách ứng dụng chúng để xây dựng giải pháp AI cho doanh nghiệp. Các phiên trình bày đi vào những khía cạnh thực tế khi phát triển tác nhân AI với Amazon Bedrock AgentCore, đặc biệt là khả năng quan sát, quản lý bộ nhớ, danh tính và triển khai môi trường thực thi.
+Tham gia **Fireside Chat with Dr. Werner** giúp tôi tiếp cận góc nhìn của một trong những người có nhiều đóng góp cho điện toán đám mây hiện đại. Buổi trao đổi đề cập đến quá trình phát triển hạ tầng của Amazon, các nguyên tắc kỹ thuật và những quyết định khi xây dựng hệ thống vận hành trên quy mô toàn cầu.
 
-Các phiên về AI doanh nghiệp giúp tôi hiểu rõ hơn những khó khăn khi đưa nguyên mẫu vào vận hành thực tế. Qua ví dụ từ Cox Automotive và tình huống chuỗi nhà hàng, tôi thấy khả năng mở rộng, bảo mật, độ tin cậy và hiệu quả chi phí ảnh hưởng trực tiếp đến các quyết định về kiến trúc.
+Chủ đề tôi thấy đặc biệt thú vị là nguồn gốc của DynamoDB. Câu chuyện cho thấy những giới hạn hạ tầng thực tế có thể thúc đẩy đổi mới công nghệ. Tôi cũng hiểu rõ hơn tầm quan trọng của việc phân tích mẫu sử dụng, chọn công nghệ phù hợp và thiết kế hệ thống hướng đến độ tin cậy, khả năng mở rộng.
 
-> Cloud Mastery mở rộng hiểu biết của tôi về Amazon Bedrock AgentCore, kiến trúc AI doanh nghiệp và các yêu cầu kỹ thuật, vận hành khi triển khai giải pháp AI có khả năng mở rộng.
+Cuộc trao đổi về **Renaissance Developer** cũng để lại cho tôi một bài học. Khi AI ngày càng ảnh hưởng đến cách phát triển phần mềm, kỹ sư cần kết hợp kiến thức chuyên môn với tư duy hệ thống, khả năng giao tiếp, sự tò mò và tinh thần chịu trách nhiệm. AI giúp đẩy nhanh quá trình phát triển, còn những người xây dựng phần mềm vẫn chịu trách nhiệm về sản phẩm cuối cùng.
 
-![Hình ảnh tại sự kiện Cloud Mastery](/images/4-EventParticipated/4.1-Cloud-Mastery/event-image.jpg)
+> Fireside Chat with Dr. Werner giúp tôi hiểu thêm về hệ thống phân tán, phương pháp vận hành và tương lai của kỹ thuật phần mềm. Buổi trao đổi nhắc tôi tiếp tục học hỏi, rèn tư duy hệ thống và chịu trách nhiệm về các giải pháp mình xây dựng trong thời đại AI.
+
+![Hình ảnh tại sự kiện Fireside Chat with Dr. Werner](/images/4-EventParticipated/4.2-Fireside-Chat/event-image.jpg)
