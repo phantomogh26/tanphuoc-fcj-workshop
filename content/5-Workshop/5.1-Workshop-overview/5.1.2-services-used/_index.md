@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Services used"
 weight: 2
 chapter: false
@@ -10,6 +11,7 @@ pre: " <b> 5.1.2. </b> "
 | Service | Role in Macket |
 | --- | --- |
 | **Amazon EC2** | Hosts the FastAPI backend and Nginx. |
+| **AWS Systems Manager** | Provides an administrative shell on **Amazon EC2** through Session Manager when configured. |
 | **AWS Lambda** | Calls the Apify API. The target architecture describes the `Skip Author` update flow. |
 | **Amazon RDS for PostgreSQL** | Stores listings, classification results, and the `Skip Author` list. |
 | **Amazon S3** | Stores listing images. |
@@ -31,4 +33,3 @@ pre: " <b> 5.1.2. </b> "
 | --- | --- |
 | OpenAI API | Classifies sellers using the system prompt and returns a JSON label for each post. |
 | Apify | Collects posts from configured public Facebook groups and sends a webhook notification when results are ready. |
-| Zalo OAuth | The planned sign-in method for Macket users. |

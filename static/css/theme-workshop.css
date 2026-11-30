@@ -106,6 +106,11 @@ body[data-url*="/4-EventParticipated/"] #body-inner img {
   height: auto;
 }
 
+#body-inner img[src*="/images/5-Workshop/"][src*="/macket-"]:not([src$="/macket-ai-worker-stages.png"]) {
+  max-width: 75%;
+  height: auto;
+}
+
 #body a.highlight:after {
   display: block;
   content: "";
