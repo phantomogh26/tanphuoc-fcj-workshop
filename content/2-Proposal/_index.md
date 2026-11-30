@@ -14,7 +14,7 @@ An AI-powered platform that helps electronics stores and resellers source used M
 
 ## 1. Executive summary
 
-Stores and resellers looking to buy used electronics directly from individuals spend time sorting through listings from other commercial sellers. Macket focuses on used Apple MacBooks and gives buyers one place to find posts that are more likely to come from individual owners.
+Stores and resellers looking to buy devices directly from individuals often spend hours scrolling through Facebook, where most of the listings they see are spam posts from other stores. Well-priced listings can appear at any time and are easy to miss. Macket focuses on used Apple MacBooks and helps buyers find listings that are more likely to come from individual owners.
 
 The platform collects posts from Facebook groups, detects duplicates, and uses an LLM to classify sellers. Buyers can filter the results and open the original post to contact the seller.
 
@@ -24,7 +24,7 @@ Macket is designed for the AWS Singapore Region. The project uses the OpenAI API
 
 **Current challenges**
 
-- Listings are scattered across Facebook groups. Buyers have to check several groups manually, and well-priced devices can sell before they find the post.
+- Large numbers of unclassified listings are scattered across Facebook groups, and other stores can buy well-priced devices soon after they are posted.
 - Posts use free text for the model, specifications, price, and condition. The same listing can also appear in more than one group.
 - Commercial listings can look like posts from individual owners, making it difficult to identify suitable sources.
 
@@ -47,7 +47,7 @@ The target architecture runs in AWS Asia Pacific (Singapore), `ap-southeast-1`. 
 - **Amazon EC2** hosts the frontend, FastAPI backend, Nginx reverse proxy, AI worker, and search and user-management logic. The initial design uses one instance to control costs.
 - **Amazon RDS for PostgreSQL** stores listings, products, sources, seller IDs, user accounts, and classifications. **Amazon S3** stores images and other unstructured data. The **S3 gateway endpoint** lets eligible EC2 traffic reach S3 over the AWS network.
 - **Amazon EventBridge Scheduler** and **AWS Lambda** are designed to schedule and orchestrate collection. Lambda requests an Apify run, and the collection service sends posts to the backend API.
-- **AWS IAM** and **AWS Secrets Manager** manage permissions and secrets. **Amazon CloudWatch** and **AWS CloudTrail** cover operational monitoring and AWS API auditing in the target architecture. Zalo OAuth is the planned sign-in method.
+- **AWS IAM** and **AWS Secrets Manager** manage permissions and secrets. **Amazon CloudWatch** and **AWS CloudTrail** cover operational monitoring and AWS API auditing in the target architecture.
 
 After collection, the backend checks for duplicate posts and known reseller IDs. The AI worker sends posts that still need classification to the model and receives a JSON result. The system stores the result in **Amazon RDS**, records newly identified reseller IDs for reuse, and serves matching listings through the web interface.
 
@@ -60,7 +60,7 @@ After collection, the backend checks for duplicate posts and known reseller IDs.
 
 ## 5. Roadmap and milestones
 
-**Phase 1 · Infrastructure foundation**
+### Phase 1 · Infrastructure foundation
 
 - Set up **EC2**, **RDS**, **VPC**, and **S3**.
 - Configure the domain, HTTPS, and backend API.
@@ -68,7 +68,7 @@ After collection, the backend checks for duplicate posts and known reseller IDs.
 - Integrate the **S3 gateway endpoint**.
 - Test connectivity between components.
 
-**Phase 2 · Automated data collection**
+### Phase 2 · Automated data collection
 
 - Complete the post collection module.
 - Integrate the external collection service.
@@ -76,7 +76,7 @@ After collection, the backend checks for duplicate posts and known reseller IDs.
 - Integrate **EventBridge Scheduler** and **AWS Lambda**.
 - Complete post and image storage.
 
-**Phase 3 · AI processing and classification**
+### Phase 3 · AI processing and classification
 
 - Integrate the LLM through the OpenAI API and consider **Amazon Bedrock** when suitable model access is available.
 - Define seller classification criteria in the system prompt.
@@ -84,15 +84,14 @@ After collection, the backend checks for duplicate posts and known reseller IDs.
 - Test classification accuracy with real data.
 - Refine the system prompt and optimize model costs.
 
-**Phase 4 · Application development**
+### Phase 4 · Application development
 
 - Complete the user interface.
 - Develop listing and seller filters.
-- Integrate Zalo OAuth.
 - Refine the search and results display.
 - Test functionality across the system.
 
-**Phase 5 · Security and operational optimization**
+### Phase 5 · Security and operational optimization
 
 - Complete CI/CD with GitHub Actions and **Amazon ECR**.
 - Integrate **CloudFront** and **AWS WAF**.
@@ -101,34 +100,32 @@ After collection, the backend checks for duplicate posts and known reseller IDs.
 - Test load and assess scalability.
 - Review and optimize AWS operating costs.
 
-## 6. Budget estimate
+## 6. Cost estimate and budget {#6-budget-estimate}
 
-The initial design limits operating costs while allowing for future growth. This preliminary estimate assumes the Singapore Region, On-Demand pricing, one **EC2** instance, and one Single-AZ **RDS** instance.
+The estimate for the Macket demo is **USD 29.36**, based on the saved **AWS Pricing Calculator** estimate captured on **28 November 2026**. A dash (**—**) in the estimate column indicates that the screenshot does not show a separate amount for that service. The total comes from the screenshot’s **Estimated cost** summary.
 
-| Service | Estimated monthly cost (USD) |
-| --- | ---: |
-| **Amazon EC2** and **EBS** | 13–23 |
-| **Amazon RDS** for PostgreSQL | 20–27 |
-| **Amazon S3** | 1–3 |
-| **Amazon ECR** | 0.5–2 |
-| **Amazon CloudFront** | 0–3 |
-| **AWS WAF** | 6–10 |
-| **Amazon Route 53** | 0.5–1 |
-| **AWS Lambda** and **EventBridge** | 0–1 |
-| **AWS Secrets Manager** | 1–3 |
-| **Amazon CloudWatch** | 1–4 |
-| **AWS CloudTrail** | 0–2 |
-| Public IPv4 | 3.65 |
-| **S3 gateway endpoint** | 0 |
-| Estimated total | 46.65–82.65 |
+The budget column retains the allowances previously planned from **AWS Cost Explorer** figures. A dash (**—**) indicates that no separate budget was set for the service.
 
-The estimate excludes **Amazon Bedrock**, the OpenAI API, the external collection service, taxes, and domain registration. Actual costs depend on resource configuration and usage.
+| Service or cost group | Reference estimate (USD) | Budget (USD) |
+| --- | ---: | ---: |
+| **Amazon RDS for PostgreSQL** | — | 23.26–30.10 |
+| **Amazon EC2** | 7.74 | 12.02–15.55 |
+| **AWS WAF** | 2.82 | 4.03–5.21 |
+| **Amazon VPC** | — | 3.67–4.75 |
+| **Amazon Route 53** | 0.50 | 0.85–1.10 |
+| **Amazon ECR** | — | 0.02–0.02 |
+| **Amazon S3** | 0.00 | 3.00–10.00 |
+| **Amazon CloudFront** | 0.09 | 5.00–20.00 |
+| **AWS Secrets Manager** | 0.00 | 2.00–5.00 |
+| **AWS Lambda** | 0.00 | 3.00–12.00 |
+| **Amazon CloudWatch** | 0.86 | — |
+| **Total** | **29.36** | **56.86–103.76** |
 
-### Costs recorded in AWS Cost Explorer
+The budget includes a contingency because the recorded costs reflect demo usage. Low traffic allows **Amazon EC2** to run on a minimal configuration. Limited collection runs keep **Amazon S3** storage usage low, and **Amazon RDS** currently runs in Single-AZ mode. The contingency covers growth in traffic and data or a future Multi-AZ deployment.
 
-The AWS Cost Explorer table for **1–30 November 2026** showed **USD 25.80** when captured on **28 November 2026**. The largest line items were **RDS** (USD 13.68) and **EC2 Instances** (USD 5.69). The figures reflect the report's applied filters.
+![Saved AWS Pricing Calculator estimate showing a total of USD 29.36](/images/2-Proposal/macket-aws-pricing-calculator-nov-2026.png)
 
-![AWS cost table and November 2026 date range](/images/2-Proposal/macket-cost-explorer-nov-2026.png)
+*Saved estimate in **AWS Pricing Calculator**.*
 
 **Cost optimization**
 

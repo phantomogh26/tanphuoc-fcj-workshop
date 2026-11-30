@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 3. </b> "
 ---
 
-Các bài viết về xử lý dữ liệu mạng xã hội và thiết kế hệ thống có tính sẵn sàng cao trên AWS.
+Phần này tổng hợp ba bài viết về AWS mà tôi tìm hiểu trong kỳ thực tập FCJ. Hai bài đầu trình bày cách dùng các dịch vụ phi máy chủ để thu thập và chuẩn hóa bài đăng mạng xã hội, sau đó phân tích nội dung bằng Amazon Bedrock. Chủ đề này giúp tôi hiểu rõ hơn luồng xử lý tin đăng trong dự án Macket. Bài thứ ba giải thích khi nào nên triển khai trên nhiều Availability Zone hoặc nhiều Region và mỗi lựa chọn ảnh hưởng thế nào đến khả năng phục hồi và chi phí.
 
 ### [Blog 1 - Phân tích dữ liệu mạng xã hội với Amazon Bedrock](3.1-blog1/)
 Tổng quan quy trình phân tích dữ liệu mạng xã hội theo hướng sự kiện với Amazon Bedrock, SQS, Lambda, Step Functions, S3, Athena và QuickSight.

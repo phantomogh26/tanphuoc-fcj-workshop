@@ -14,7 +14,7 @@ Nền tảng dùng AI để giúp cửa hàng và reseller tìm nguồn MacBook 
 
 ## 1. Tóm tắt dự án
 
-Cửa hàng và reseller muốn thu mua thiết bị trực tiếp từ người dùng cá nhân thường phải đọc nhiều bài đăng của những người bán thương mại khác. Macket tập trung vào thị trường Apple MacBook đã qua sử dụng và giúp người thu mua tìm các bài đăng có khả năng đến từ người bán máy chính chủ.
+Cửa hàng và reseller muốn thu mua thiết bị trực tiếp từ người dùng cá nhân thường phải liên tục lướt Facebook nhiều giờ, mà chủ yếu là các bài đăng bán spam của các cửa hàng khác. Nhưng bài đăng bán với giá tốt lại có thể xuất hiện bất kỳ lúc nào và dễ bị bỏ sót. Macket tập trung vào thị trường Apple MacBook đã qua sử dụng và giúp người thu mua tìm các bài đăng có khả năng đến từ người bán máy chính chủ.
 
 Hệ thống thu thập bài đăng từ các nhóm Facebook, phát hiện nội dung trùng lặp và dùng mô hình ngôn ngữ lớn (LLM) để phân loại người bán. Người thu mua có thể lọc kết quả và mở bài đăng gốc để liên hệ.
 
@@ -24,7 +24,7 @@ Macket được thiết kế cho AWS Region Singapore. Dự án hiện dùng Ope
 
 **Khó khăn hiện tại**
 
-- Bài đăng phân tán trong nhiều nhóm Facebook. Người thu mua phải theo dõi từng nhóm, trong khi những máy có giá tốt có thể đã được bán trước khi họ thấy bài đăng.
+- Bài đăng phân tán trong nhiều nhóm Facebook, với số lượng lớn và không được phân loại. Trong khi các bài đăng với giá tốt có thể xuất hiện và bị thu mua nhanh chóng bởi các cửa hàng khác.
 - Model, cấu hình, giá và tình trạng máy thường được viết dưới dạng văn bản tự do. Cùng một bài đăng có thể xuất hiện ở nhiều nhóm.
 - Bài đăng của reseller có thể giống bài thanh lý của cá nhân, khiến người thu mua khó xác định nguồn hàng phù hợp.
 
@@ -47,7 +47,7 @@ Kiến trúc mục tiêu sử dụng AWS Region Asia Pacific (Singapore), `ap-so
 - **Amazon EC2** chạy frontend, backend FastAPI, Nginx reverse proxy, AI Worker, logic tìm kiếm và quản lý người dùng. Giai đoạn đầu dùng một instance để kiểm soát chi phí.
 - **Amazon RDS for PostgreSQL** lưu bài đăng, thông tin sản phẩm, nguồn thu thập, UID người bán, tài khoản và kết quả phân loại. **Amazon S3** lưu ảnh và dữ liệu phi cấu trúc. **S3 gateway endpoint** cho phép lưu lượng phù hợp từ **EC2** đến **S3** đi qua mạng AWS.
 - **Amazon EventBridge Scheduler** và **AWS Lambda** được thiết kế để lên lịch và điều phối việc thu thập. **Lambda** gửi yêu cầu chạy tác vụ cho Apify, sau đó dịch vụ thu thập chuyển bài đăng về backend API.
-- **AWS IAM** và **AWS Secrets Manager** quản lý quyền truy cập và thông tin bí mật. **Amazon CloudWatch** và **AWS CloudTrail** đảm nhiệm giám sát vận hành và ghi nhận hoạt động API trong kiến trúc mục tiêu. Zalo OAuth là phương thức đăng nhập dự kiến.
+- **AWS IAM** và **AWS Secrets Manager** quản lý quyền truy cập và thông tin bí mật. **Amazon CloudWatch** và **AWS CloudTrail** đảm nhiệm giám sát vận hành và ghi nhận hoạt động API trong kiến trúc mục tiêu.
 
 Sau khi nhận dữ liệu, backend kiểm tra bài đăng trùng lặp và đối chiếu UID với danh sách reseller đã biết. AI Worker gửi những bài còn cần phân loại đến mô hình và nhận kết quả JSON. Hệ thống lưu kết quả trong **Amazon RDS**, ghi nhận UID của reseller mới để tái sử dụng và hiển thị các bài phù hợp trên web.
 
@@ -60,35 +60,38 @@ Sau khi nhận dữ liệu, backend kiểm tra bài đăng trùng lặp và đ�
 
 ## 5. Lộ trình phát triển
 
-**Giai đoạn 1 · Hạ tầng nền tảng**
+### Giai đoạn 1 · Hạ tầng nền tảng
 
 - Thiết lập **EC2**, **RDS**, **VPC** và **S3**.
 - Cấu hình tên miền, HTTPS và Backend API.
 - Thiết lập Public Subnet, Private DB Subnet và Security Group.
 - Tích hợp **S3 Gateway Endpoint**.
 - Kiểm thử kết nối giữa các thành phần.
-**Giai đoạn 2 · Tự động hóa thu thập dữ liệu**
+
+### Giai đoạn 2 · Tự động hóa thu thập dữ liệu
 
 - Hoàn thiện module thu thập bài đăng.
 - Tích hợp dịch vụ crawling bên ngoài.
 - Xây dựng cơ chế phát hiện dữ liệu trùng lặp.
 - Tích hợp **EventBridge Scheduler** và **AWS Lambda**.
 - Hoàn thiện quá trình lưu trữ bài đăng và hình ảnh.
-**Giai đoạn 3 · Xử lý và phân loại bằng AI**
+
+### Giai đoạn 3 · Xử lý và phân loại bằng AI
 
 - Tích hợp LLM qua OpenAI API và xem xét chuyển sang **Amazon Bedrock** khi có quyền truy cập mô hình phù hợp.
 - Xây dựng System Prompt quy định các tiêu chí phân loại người bán.
 - Hoàn thiện AI Worker tự động phân tích nội dung bài đăng.
 - Kiểm thử độ chính xác của kết quả phân loại trên dữ liệu thực tế.
 - Tối ưu System Prompt và chi phí sử dụng mô hình AI.
-**Giai đoạn 4 · Phát triển ứng dụng**
+
+### Giai đoạn 4 · Phát triển ứng dụng
 
 - Hoàn thiện giao diện người dùng.
 - Phát triển các bộ lọc bài đăng và người bán.
-- Tích hợp Zalo OAuth.
 - Tối ưu trải nghiệm tìm kiếm và hiển thị kết quả.
 - Thực hiện kiểm thử chức năng toàn hệ thống.
-**Giai đoạn 5 · Bảo mật và tối ưu vận hành**
+
+### Giai đoạn 5 · Bảo mật và tối ưu vận hành
 
 - Hoàn thiện quy trình CI/CD với GitHub Actions và **Amazon ECR**.
 - Tích hợp **CloudFront** và **AWS WAF**.
@@ -96,36 +99,33 @@ Sau khi nhận dữ liệu, backend kiểm tra bài đăng trùng lặp và đ�
 - Thiết lập giám sát thông qua **CloudWatch** và **CloudTrail**.
 - Thực hiện kiểm thử tải và đánh giá khả năng mở rộng.
 - Đánh giá và tối ưu chi phí vận hành AWS.
-## 6. Dự toán chi phí
 
-Kiến trúc Macket được thiết kế theo hướng tiết kiệm chi phí trong giai đoạn phát triển ban đầu, đồng thời duy trì khả năng mở rộng khi số lượng người dùng tăng lên.
+## 6. Dự toán và ngân sách {#6-dự-toán-chi-phí}
 
-Dự toán sơ bộ dưới đây sử dụng Region Singapore, mô hình On-Demand, một **EC2** instance và một **RDS** instance Single-AZ.
+Dự toán cho cấu hình demo Macket là **29,36 USD**, theo bản dự toán đã lưu trên **AWS Pricing Calculator** ngày **28/11/2026**. Dấu **—** ở cột dự toán cho biết ảnh chụp chưa hiển thị số tiền riêng của dịch vụ đó. Tổng lấy trực tiếp từ mục **Estimated cost** trong ảnh.
 
-| Dịch vụ | Chi phí dự kiến/tháng (USD) |
-| --- | ---: |
-| **Amazon EC2** và **EBS** | 13–23 |
-| **Amazon RDS** PostgreSQL | 20–27 |
-| **Amazon S3** | 1–3 |
-| **Amazon ECR** | 0.5–2 |
-| **Amazon CloudFront** | 0–3 |
-| **AWS WAF** | 6–10 |
-| **Amazon Route 53** | 0.5–1 |
-| **AWS Lambda** và **EventBridge** | 0–1 |
-| **AWS Secrets Manager** | 1–3 |
-| **Amazon CloudWatch** | 1–4 |
-| **AWS CloudTrail** | 0–2 |
-| Public IPv4 | 3.65 |
-| **S3 Gateway Endpoint** | 0 |
-| Tổng chi phí dự kiến | 46.65–82.65 |
+Cột ngân sách giữ mức dự phòng đã lập từ số liệu **AWS Cost Explorer**. Dấu **—** ở cột này cho biết dịch vụ chưa có mức ngân sách riêng.
 
-Dự toán chưa bao gồm chi phí **Amazon Bedrock**, OpenAI API, dịch vụ crawling bên ngoài, thuế và đăng ký tên miền. Chi phí thực tế phụ thuộc vào cấu hình tài nguyên và mức độ sử dụng.
+| Dịch vụ hoặc nhóm chi phí | Dự toán tham chiếu (USD) | Ngân sách (USD) |
+| --- | ---: | ---: |
+| **Amazon RDS for PostgreSQL** | — | 23,26–30,10 |
+| **Amazon EC2** | 7,74 | 12,02–15,55 |
+| **AWS WAF** | 2,82 | 4,03–5,21 |
+| **Amazon VPC** | — | 3,67–4,75 |
+| **Amazon Route 53** | 0,50 | 0,85–1,10 |
+| **Amazon ECR** | — | 0,02–0,02 |
+| **Amazon S3** | 0,00 | 3,00–10,00 |
+| **Amazon CloudFront** | 0,09 | 5,00–20,00 |
+| **AWS Secrets Manager** | 0,00 | 2,00–5,00 |
+| **AWS Lambda** | 0,00 | 3,00–12,00 |
+| **Amazon CloudWatch** | 0,86 | — |
+| **Tổng** | **29,36** | **56,86–103,76** |
 
-### Chi phí ghi nhận trên AWS Cost Explorer
+Ngân sách có thêm phần dự phòng vì chi phí ghi nhận phản ánh giai đoạn demo. Lượng truy cập còn thấp nên **Amazon EC2** chỉ chạy với cấu hình tối thiểu. Các lượt thu thập còn giới hạn nên dung lượng lưu trữ trên **Amazon S3** chưa đáng kể, và **Amazon RDS** hiện chạy Single-AZ. Khoản dự phòng dành cho lúc lưu lượng và dữ liệu tăng, hoặc khi cần triển khai Multi-AZ.
 
-Bảng AWS Cost Explorer cho kỳ **01–30/11/2026** hiển thị **25,80 USD** tại thời điểm chụp ngày **28/11/2026**. Hai khoản lớn nhất là **RDS** (13,68 USD) và **EC2 Instances** (5,69 USD). Đây là số liệu của báo cáo có bộ lọc đang áp dụng.
+![Bản dự toán đã lưu trong AWS Pricing Calculator hiển thị tổng 29,36 USD](/images/2-Proposal/macket-aws-pricing-calculator-nov-2026.png)
 
-![Bảng chi phí AWS và kỳ báo cáo tháng 11/2026](/images/2-Proposal/macket-cost-explorer-nov-2026.png)
+*Bản dự toán đã lưu trên **AWS Pricing Calculator**.*
 
 **Chiến lược tối ưu chi phí**
 

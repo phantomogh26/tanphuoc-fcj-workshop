@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 3. </b> "
 ---
 
-These articles cover social media data pipelines and highly available architecture on AWS.
+This section brings together three articles on AWS that I explored during my FCJ internship. The first two explore how to collect and standardize social media posts with serverless services and analyze them with Amazon Bedrock. These topics helped me understand the data flow behind Macket, which works with listings from social media. The third article looks at when to use multiple Availability Zones or Regions and how each choice affects resilience and cost.
 
 ### [Blog 1 - Guidance for Social Media Insights on AWS](3.1-blog1/)
 An overview of an event-driven social-media analytics pipeline using Amazon Bedrock, SQS, Lambda, Step Functions, S3, Athena, and QuickSight.
